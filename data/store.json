@@ -1,6 +1,51 @@
 {
   "recommendations": [
     {
+      "date": "2026-11-30",
+      "papers": [
+        {
+          "id": "8e6685d13ae8d6a7",
+          "title": "Decoupling the clocks of learning and computing in spiking neural networks",
+          "abstract": "Biological intelligence thrives on minimal power despite its noisy, imperfect components, with neurons that communicate through voltage spikes. Brain-inspired computing seeks to bring such efficiency to real devices, which requires training methods tailored to them. The standard way to train spiking neural networks, backpropagation through time, computes weight updates through every step of a simulated device, so faithful or long simulations can make training costly and unstable. Here we show that spiking networks can learn reliably and efficiently by decoupling the clock of learning from that of computing. Our method, ChronoProp, calculates weight updates from each neuron's spike counts in fixed time bins using its measured input-output function. Compared with backpropagation through time, ChronoProp reaches similar accuracy in image classification, with about 3 times less training time and 20 times less memory at the finest timestep tested, and up to 10 times fewer spikes. On spoken-word benchmarks, ChronoProp is far more accurate in recurrent networks at fine timesteps, and with simple, hardware-compatible techniques it approaches the best published models. These networks also tolerate simulated hardware defects and limitations better than those trained with backpropagation through time. Therefore, ChronoProp enables stable and efficient training in simulations close to the continuous time of analog hardware.",
+          "authors": [
+            "Michalis Pagkalos",
+            "Panayiota Poirazi"
+          ],
+          "url": "http://arxiv.org/abs/2611.34381v1",
+          "pdfUrl": "http://arxiv.org/pdf/2611.34381v1",
+          "source": "arXiv",
+          "publishedAt": "2026-11-25T13:45:07Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 35.67480011243386,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "5917dbe58389b594",
+          "title": "Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs",
+          "abstract": "To tackle fine-grained visual reasoning, such as the classic \"Where is Waldo?\", recent Vision-Language Models (VLMs) adopt active visual search, which dynamically examines images in a multi-turn paradigm. Existing methods execute the search as a sequential chain of crop-and-zoom actions and reasoning across turns, resulting in an open-ended trajectory that requires costly full-backbone reinforcement learning (RL) and incurs high latency. In fact, modern VLMs can already reason over the global scene and locate regions of interest in a single turn, allowing them to be analyzed independently for fine local details rather than through step-by-step exploration. Building on this insight, we collapse open-ended search into a deterministic three-turn trajectory: the VLM first proposes a search policy and all candidate crops from the global view, next inspects each zoomed-in patch in parallel to produce local findings, and then aggregates them into a final answer. Fully leveraging the VLM's own capabilities, we can steer this search simply by learning as few as four prefix tokens via supervised fine-tuning while keeping the model completely frozen. Across five challenging fine-grained benchmarks, our method consistently outperforms both multi-turn RL methods and frontier proprietary models, surpassing Claude Opus 4.8 by 15.3% on WaldoBench and boosting Gemini 3.1 Pro by up to 50.4% when transferring proposed crops as a plug-and-play visual front-end.",
+          "authors": [
+            "Feng Wang",
+            "Yaojie Liu",
+            "Zeeshan Hayder",
+            "Vu Minh Hieu Phan",
+            "Alan Yuille",
+            "Wen-Sheng Chu"
+          ],
+          "url": "http://arxiv.org/abs/2611.35551v1",
+          "pdfUrl": "http://arxiv.org/pdf/2611.35551v1",
+          "source": "arXiv",
+          "publishedAt": "2026-11-26T04:58:51Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.720124186507938,
+          "reason": "Matches Reinforcement Learning."
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "papers": [
         {
@@ -6678,140 +6723,6 @@
           ],
           "score": 53.91117515128968,
           "reason": "Matches Test-Time Adaptation, Reinforcement Learning."
-        }
-      ]
-    },
-    {
-      "date": "2026-08-24",
-      "papers": [
-        {
-          "id": "03d7c61d57b4a0ba",
-          "title": "Event-triggered Implicit Perturbation for Zeroth-Order Fine-Tuning of Spiking Transformers",
-          "abstract": "Zeroth-order (ZO) optimization estimates gradients using only forward-pass evaluations, making it suitable for fine-tuning non-differentiable, event-driven spiking neural networks (SNNs). However, its deployment on in-memory computing (IMC) accelerators is constrained by the repeated read-modify-write (RMW) operations arising from explicit weight perturbation and the prohibitive hardware footprint of random number generators (RNGs) for statistically independent per-weight perturbations. To address these challenges, we propose an implicit-perturbation ZO (IPZO) architecture in which perturbation sums computed by an event-triggered perturbation generation unit (PGU) are combined with the weighted sums produced by the IMC array, eliminating perturbation-induced RMW operations while preserving weight-stationary execution of IMC. By exploiting spike sparsity, the PGU generates and accumulates perturbation contributions only for spike-activated weight rows, reducing the required row dimension of the RNG array. An address-driven XOR recombination scheme (PGU-XOR) is further introduced to mitigate the spatial correlations caused by direct RNG reuse (PGU-Reuse). The results show that (1) PGU-XOR matches software RNGs in accuracy on Spikingformer/CIFAR-10 (76.41% vs. 76.53%) and perplexity (PPL) on SpikeGPT/WikiText-2 (54.20 vs. 53.23), whereas PGU-Reuse degrades accuracy by 9.56 percentage points and increases PPL by 11.8; (2) implemented in a TSMC 16-nm CMOS technology, PGU-XOR incurs 40.3%-46.0% area and 15.2%-48.9% energy overhead per matrix-vector multiplication relative to PGU-Reuse, yet its faster convergence reduces the total perturbation energy to 0.51x that of PGU-Reuse at iso-accuracy; (3) IPZO reduces the perturbation energy to 0.46x-0.83x that of conventional explicit weight perturbation for a batch size of B=64 and T=4 time steps, with the advantage growing as BT decreases.",
-          "authors": [
-            "Tengteng Lei",
-            "Prabodh Katti",
-            "Rashi Dutt",
-            "Houssem Sifaou",
-            "Tan Peng",
-            "Osvaldo Simeone",
-            "Kai Xu",
-            "Bipin Rajendran"
-          ],
-          "url": "http://arxiv.org/abs/2608.21223v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.21223v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-21T15:32:56Z",
-          "topics": [
-            "snn",
-            "neurosim"
-          ],
-          "score": 53.76581661375661,
-          "reason": "Matches SNN / Neuromorphic, NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "c43272cfe4ce8379",
-          "title": "AUSO: Action-Level Unified Skill Optimization from Internalization to Utilization",
-          "abstract": "Skills play different roles as an agent's policy evolves: they should first provide learnable knowledge, then support capability formation, and finally be invoked only when they improve individual decisions. Existing methods rarely model this lifecycle. They either keep skills outside the model, fully internalize them, or select among internalization and utilization objectives through noisy task-level success rates. Such designs fragment training and assign uniform importance to actions within the same trajectory, even though skill guidance may help some decisions while distracting others. To solve these problems, we introduce AUSO (Action-level Unified Skill Optimization), which unifies skill learning and skill use through a progressive, action-aware optimization process. At the beginning of training, AUSO jointly learns from teacher guidance and environmental outcomes, enabling the policy to acquire foundational skills without losing task-oriented feedback. It subsequently emphasizes outcome-based policy optimization to consolidate autonomous problem-solving ability. As the policy matures, AUSO evaluates each sampled action under both skill-conditioned and skill-free contexts. The resulting action-level information signal is coupled with the trajectory outcome advantage, allowing beneficial skill-sensitive actions to receive stronger updates and harmful ones to be suppressed. Therefore, skills gradually transition from an external source of supervision into decision knowledge whose utilization is adapted to its action-level benefit, while reinforcement learning remains the shared backbone across all stages. Experiments on ALFWorld, WebShop, and SearchQA show that AUSO consistently improves agent performance and out-of-distribution generalization over competitive baselines.",
-          "authors": [
-            "Huizu Lin",
-            "Chengkai Huang",
-            "Tianqi Gao",
-            "Tao Huang",
-            "Daijiao Liu",
-            "Tongxin Li",
-            "Xiaoyan Sun",
-            "Lina Yao"
-          ],
-          "url": "http://arxiv.org/abs/2608.21292v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.21292v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-21T16:53:27Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 35.769810496031745,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "dd60be3f80bdac57",
-          "title": "Semantically Compatible Knowledge Distillation for Cross-Domain Object Detection with Vision Foundation Models",
-          "abstract": "Vision foundation models (VFMs) offer strong generalization capabilities for domain-adaptive object detection (DAOD). However, existing VFM-based methods overlook the spatial-scale discrepancy between teacher and student feature maps, resulting in semantic incompatibility that weakens both feature alignment and pseudo-label learning. Moreover, domain shift can cause source-trained VFM teachers to miss target-domain objects, limiting the quality of their pseudo-labels. To address these issues, we propose the Semantic Localization-Enhanced Teacher (SLE-T), a semantically compatible knowledge-distillation framework built around a lightweight SLE Adapter for DINOv2. SLE Adapter injects pretrained local-texture priors into DINOv2 to improve cross-domain recognition and reformulates its features into dense representations that are spatially and semantically compatible with the student detector. SLE-T transfers the resulting teacher knowledge through either pseudo-label learning or feature alignment. We instantiate SLE-T with DINOv2-B and DINOv2-L (the ViT-B and ViT-L variants) and compare them with the larger DINOv2-G teacher. Extensive experiments on three DAOD benchmarks demonstrate that our method achieves state-of-the-art performance, and ablation studies confirm the importance of teacher-student semantic compatibility. Notably, SLE-T with DINOv2-B produces competitive or superior pseudo-labels using approximately one-quarter of the training time of DINOv2-G and substantially less GPU memory, demonstrating efficient VFM knowledge transfer under limited computational resources.",
-          "authors": [
-            "Qifeng Zhang",
-            "Ting Xiang",
-            "Zeyuan Bai",
-            "Changjian Chen"
-          ],
-          "url": "http://arxiv.org/abs/2608.20916v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.20916v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-21T09:36:02Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.74811324074074,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "ccf0c598ef87d394",
-          "title": "Coulomb blockade-like transport and enhanced memory in organic transistors embedded with sub-nm Pt nanoparticles for neuromorphic computing",
-          "abstract": "Organic transistors are playing an increasingly important role for neuromorphic applications. However, devices that rely solely on ferroelectric switching or on interface traps for their multi-conductance states exhibit limited memory windows. Here, we introduce an ultrathin oxide layer with a uniform distribution of sub-nm platinum nanoparticles (PtNPs) at the interface of a polymer semiconducting and a ferroelectric dielectric in a thin film transistor architecture. The interfacial stack, Al$_2$O$_3$/PtNP/Al$_2$O$_3$, provides a viable route for localized charge trapping and de-trapping in a region where it can most effectively influence the channel conductance. The organic transistors display a large memory window (> 20 V) in their current-voltage characteristics. The sub-nm PtNPs give rise to features that are consistent with room temperature Coulomb blockade-like transport, supporting discrete and well-separated levels within the memory window. The devices support multimodal programming using electrical and optical stimuli with both long-term plasticity and enhanced short-term plasticity (STP) phenomena. These results open new directions for implementing STP in the development of neuromorphic computing.",
-          "authors": [
-            "Arash Ghobadi",
-            "Thomas B. Kallaos",
-            "Abhi Abhijeet",
-            "Stephen C. Klue",
-            "Joseph C. Mathai",
-            "Carsten A. Ullrich",
-            "Shubhra Gangopadhyay",
-            "Suchismita Guha"
-          ],
-          "url": "http://arxiv.org/abs/2608.20245v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.20245v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-20T16:41:23Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.69778337962963,
-          "reason": "Matches SNN / Neuromorphic."
-        },
-        {
-          "id": "4b7f90542087a710",
-          "title": "Amorphous and Nanocrystalline Topological Semimetal YPtBi/W/CoFeB Heterostructures for BEOL-Compatible Spin-Orbit Torque Devices",
-          "abstract": "Spin-orbit torque (SOT) devices require spin-source materials that combine efficient charge-to-spin conversion with back-end-of-line (BEOL) thermal compatibility. Here, we show that YPtBi/W/CoFeB heterostructures deposited directly on Si/SiOx remain predominantly amorphous or weakly nanocrystalline from room temperature to 400 °C while preserving a large effective damping-like SOT response. Anomalous Hall and harmonic Hall measurements, together with X-ray diffraction, cross-sectional transmission electron microscopy, X-ray reflectivity, and electron energy-loss spectroscopy, show that the response does not correlate with bulk crystallization of YPtBi. Instead, the interfacial analysis indicates that the strongest trend of the spin Hall angle is associated with the chemistry of the upper YPtBi/W boundary: the effective SOT response tracks the integrated W concentration at that YPtBi surface. Meanwhile, a two-spin source analysis shows that the Pt-W-rich interlayer provides only a small positive correction, insufficient to explain the large negative effective spin Hall angle by itself. The dominant control variable is therefore inferred to be the incorporation of W into the upper YPtBi interface, which plausibly modifies the local electronic structure of YPtBi and amplifies the stack-level response. These results provide a more physically constrained interpretation of the stack behavior and identify a BEOL-compatible route to disordered topological spin-source layers for scaled SOT memory and compute-in-memory hardware.",
-          "authors": [
-            "Quang Le",
-            "Brian R. York",
-            "Cherngye Hwang",
-            "Xiaoyong Liu",
-            "Tsann Lin",
-            "Xiaoyu Xu",
-            "Yudi Wang",
-            "Jia Li",
-            "Mazin Osman",
-            "Katherine Le",
-            "Maher Osman",
-            "Son Le",
-            "Lei Xu",
-            "Maki Maeda",
-            "Tuo Fan",
-            "Yu Tao",
-            "Hisashi Takano",
-            "Sho Kagami",
-            "Ohiro Fujie",
-            "Pham Nam Hai"
-          ],
-          "url": "http://arxiv.org/abs/2608.20021v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.20021v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-20T13:31:50Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.6883810978836,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
     }
