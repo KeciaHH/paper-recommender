@@ -1,6 +1,111 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-01",
+      "papers": [
+        {
+          "id": "6fb955f38c173c7a",
+          "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+          "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+          "authors": [
+            "Xueyi Liu",
+            "Haozhe Cui",
+            "Xizhe Feng",
+            "He Wang",
+            "Li Yi"
+          ],
+          "url": "http://arxiv.org/abs/2611.41908v1",
+          "pdfUrl": "http://arxiv.org/pdf/2611.41908v1",
+          "source": "arXiv",
+          "publishedAt": "2026-11-30T18:59:48Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.954523879794973,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "f80870766560c991",
+          "title": "StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing",
+          "abstract": "Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. Hyperdimensional Computing (HDC) is a brain-inspired computing paradigm that encodes input features into low-precision, high-dimensional vectors with simple element-wise operations, making it well-suited for resource-constrained edge platforms. Recent work enhances HDC accuracy for graph classification via Nyström kernel approximations. Existing FPGA implementations of Nyström-based HDC, however, primarily target small graph benchmarks and execute processing stages sequentially. This limits support for large graphs and increases end-to-end inference latency. To address these challenges, we propose StreamHD, a streaming FPGA architecture for Nyström based HDC graph classification at the edge that supports graphs exceeding on-chip storage capacity while reducing end-to-end inference latency. Implemented on an AMD Zynq UltraScale+ (ZCU104) FPGA, StreamHD achieves an average 3.1x speedup over the non-streaming implementation. Compared with optimized CPU and GPU baselines, StreamHD achieves 14.3x (8.4x) speedup and 199.7x (273.8x) better energy efficiency, respectively.",
+          "authors": [
+            "Jebacyril Arockiaraj",
+            "Dhruv Parikh",
+            "Viktor Prasanna"
+          ],
+          "url": "http://arxiv.org/abs/2611.41866v1",
+          "pdfUrl": "http://arxiv.org/pdf/2611.41866v1",
+          "source": "arXiv",
+          "publishedAt": "2026-11-30T18:47:26Z",
+          "topics": [
+            "dvfs"
+          ],
+          "score": 27.953910453869046,
+          "reason": "Matches DVFS / Energy."
+        },
+        {
+          "id": "280676edb711e897",
+          "title": "Local credit assignment through short-term synaptic states in spiking networks",
+          "abstract": "Short-term synaptic plasticity (STP) gives spiking networks a memory, because the transient state of a synapse retains a trace of past spikes. To use this memory for a task with delayed outcomes, learning must propagate errors through these synaptic states. The gradient computed by backpropagation through time (BPTT) includes this path, whereas eligibility propagation (e-prop), a local approximation of it, omits it. E-prop can learn to read a synaptic memory, through the synaptic release in its eligibility trace, but not to write it. From an exact factorisation of the gradient, we derive STP-extended e-prop (STPx e-prop), which preserves the sensitivity of outgoing synaptic states exactly, as a second eligibility trace, and approximates the associated credit as e-prop does, with random feedback of which the new trace uses only the sign. The resulting rule combines locally computed traces with broadcast output errors and requires no weight transport. On delayed association without an initial cue preference, STPx e-prop achieves a test accuracy of 0.95 (BPTT 0.96), whereas e-prop and BPTT without this path remain at chance. On delayed XOR, it achieves 0.96 (BPTT 0.99), where e-prop also remains at chance, and on evidence accumulation it outperforms e-prop by 0.12-0.13. These results show that spiking networks can learn to write task-relevant information into short-term synaptic memory using local signals, as neuromorphic on-chip learning requires.",
+          "authors": [
+            "Mauricio A. Diaz",
+            "Janina Hesse"
+          ],
+          "url": "http://arxiv.org/abs/2611.41080v1",
+          "pdfUrl": "http://arxiv.org/pdf/2611.41080v1",
+          "source": "arXiv",
+          "publishedAt": "2026-11-30T12:46:28Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 27.936005361276454,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "9aa978f3962815b3",
+          "title": "State-Dependent Hybrid Computing for Robust and Efficient LLaMA 3.2-1B Inference Under Noisy Compute Models",
+          "abstract": "Large language models (LLMs) rely on compute-intensive matrix operations, making efficient inference increasingly difficult as sequence length and model size grow. Analog computation can improve efficiency, but may also degrade model accuracy. This paper proposes a dynamic hybrid computing architecture that adaptively selects between a noisy analog and digital execution at runtime based on noise level, context length, token entropy, and activation statistics. Rather than using a fixed layer-wise execution strategy, the proposed method performs state-dependent routing that better balances output quality and compute cost. By using a Gaussian noise model to simulate compute-in-memory (CIM) hardware noise on WikiText-2 with LLaMA 3.2-1B, we observe that the proposed method reduces a normalized compute-cost proxy by 45\\% relative to FP16 while limiting perplexity degradation to approximately 8.2\\%. These results indicate that runtime-aware precision routing is a promising strategy for improving efficiency under noisy analog computation, although validation on hardware-calibrated analog CIM remains a future work.",
+          "authors": [
+            "Adeyemi Adeseye",
+            "Aisvarya Adeseye",
+            "Hannu Tenhunen",
+            "Nianxiong Tan",
+            "Jouni Isoaho"
+          ],
+          "url": "http://arxiv.org/abs/2611.40920v1",
+          "pdfUrl": "http://arxiv.org/pdf/2611.40920v1",
+          "source": "arXiv",
+          "publishedAt": "2026-11-30T11:11:43Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.931305459656084,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        },
+        {
+          "id": "f5f405f6a900c27f",
+          "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
+          "abstract": "Existing EEG systems struggle with degraded signal fidelity under motion and limited responsiveness due to latency and power constraints of tethered processing - limiting their use in real-world Brain-Computer Interface (BCI) applications. We present EdgeWizard, a fully integrated, motion-resilient EEG wearable that combines spring-loaded dry electrodes, a six-layer flexible PCB with a dedicated noise electrode layer, and a low-power SoC with a coarse-grained reconfigurable accelerator (CGRA). To enable efficient edge inference, we developed LPEEGNet, a 6-bit quantized, hardware-aware EEGNet variant that achieves 794x speedup and 25x memory reduction over the float32 baseline at 59.2GOPS/W. In a 15-participant IRB-approved trials, EdgeWizard achieved 95% Steady State Visual Evoked Potential (SSVEP) classification accuracy while users were walking at 3km/h, with end-to-end latency at 34.1ms and 71mW total power consumption (23 hours on a 500 mAh battery). To demonstrate the system's architectural robustness, we further validated the CGRA running LPEEGNet using the Siena Scalp EEG dataset, achieving 94.96% balanced accuracy, nearly matching the performance of the full-precision EEGNet (95.21%) across high-density, wet-electrode clinical data.",
+          "authors": [
+            "Teck Lun Goh",
+            "Rohan Juneja",
+            "Vishruti Ranjan",
+            "Tulika Mitra",
+            "Li-Shiuan Peh"
+          ],
+          "url": "http://arxiv.org/abs/2611.40625v1",
+          "pdfUrl": "http://arxiv.org/pdf/2611.40625v1",
+          "source": "arXiv",
+          "publishedAt": "2026-11-30T07:54:08Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.921504699074074,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "papers": [
         {
@@ -6698,31 +6803,6 @@
           ],
           "score": 27.96080160714286,
           "reason": "Matches SNN / Neuromorphic."
-        }
-      ]
-    },
-    {
-      "date": "2026-08-25",
-      "papers": [
-        {
-          "id": "aaa57a50eaa59e26",
-          "title": "Reward-Free Continual Adaptation for Resilient Space Robots",
-          "abstract": "Space robots operate in extreme environments where hardware degradation can critically compromise traditional control strategies. While continual reinforcement learning offers a promising mechanism for online adaptation, it inherently requires access to a reward signal during deployment. However, precise reward computation in space is often infeasible due to the lack of external tracking systems and the overall complexity of the environment. To address the challenge of unobservable rewards, we introduce a reward-free continual learning framework that leverages latent-state world models. By pre-training a model-based agent across diverse simulations, the world model learns a robust predictor of the reward structure within its latent space. Upon deployment to an environment with severe hardware degradation, we freeze the observation encoder and reward predictor to update only the transition dynamics of the world model through unsupervised rollouts. By training the policy entirely on imagined trajectories generated by this updated world model, the agent adapts to altered dynamics without receiving new rewards. We demonstrate our approach across simulated planetary traversal, orbital navigation, and precision assembly tasks subjected to severe morphological failures.",
-          "authors": [
-            "Andrej Orsula",
-            "Miguel Olivares-Mendez",
-            "Carol Martinez"
-          ],
-          "url": "http://arxiv.org/abs/2608.23452v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.23452v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-24T16:23:36Z",
-          "topics": [
-            "tta",
-            "rl"
-          ],
-          "score": 53.91117515128968,
-          "reason": "Matches Test-Time Adaptation, Reinforcement Learning."
         }
       ]
     }
