@@ -1,6 +1,66 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-02",
+      "papers": [
+        {
+          "id": "2d8c630b3b88f13c",
+          "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+          "abstract": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched action branches from a shared history, while the Long-Horizon Loop Consistency Reward evaluates scene recovery at pose-matched revisits along closed camera trajectories. Both rewards combine semantic and geometric feedback, with cross-action supervision additionally anchoring information preservation to the last history observation. Together with action-following and visual-quality feedback, they form a three-level reward framework. Stagewise reward training progresses from action-and-quality warm-up to cross-action training and then loop training, with no reward evaluation or optimization at inference. We further introduce CohereBench and the accompanying CohereData to support consistency training and evaluate cross-action scene preservation and single- and repeated-loop consistency over short, medium, and long horizons. Experiments demonstrate leading cross-action and loop consistency on CohereBench and improved subject and background consistency on VBench. Systematic ablations validate the benefits of our consistency rewards and stagewise training.",
+          "authors": [
+            "Junyuan Xiao",
+            "Yawen Shao",
+            "Siyu Ren",
+            "Xin Zhou",
+            "Jingqi Tian",
+            "Cheng Chen",
+            "Kepan Nan",
+            "Chen Zhao",
+            "Zhennan Chen",
+            "Zhehan Kan",
+            "Yanlin Liu",
+            "FengJiao Chen",
+            "Xuezhi Cao",
+            "Wenming Yang",
+            "Dingkang Liang"
+          ],
+          "url": "http://arxiv.org/abs/2612.02452v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.02452v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-01T18:59:41Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.934264230324075,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "efe9b5b543f78217",
+          "title": "Separating Measurement Artifacts from Endurance Degradation in HfOx-Based FeFETs",
+          "abstract": "Ferroelectric field-effect transistors (FeFETs) are promising candidates for nonvolatile memory and neuromorphic computing, but their limited endurance remains a major reliability challenge. Meaningful comparison of FeFET endurance across devices and studies requires measurement methodologies that separate cycling-induced degradation from measurement-induced effects. Here, we show that the extracted endurance depends strongly on the cycling conditions, readout scheme, and pulse parameters. In particular, bipolar readout protocols that probe both low- and high-threshold-voltage states after each cycling interval can substantially inflate the apparent endurance when the parameters are not carefully optimized, yielding values exceeding $10^{8}$ cycles. For example, reducing the cycling inter-pulse delay by four orders of magnitude increases the apparent endurance by approximately four orders of magnitude, while the cycling-pulse amplitude likewise exerts a strong influence. These results show that non-optimized conditions can either accelerate apparent memory-window closure or artificially extend the extracted endurance. Moreover, tracking the evolution of the full transfer characteristics, rather than relying on a single readout metric, enables a more reliable assessment of endurance by resolving both threshold-voltage shifts and subthreshold-swing degradation. Overall, this work provides an experimental framework for separating measurement artifacts from endurance degradation and for establishing reliable benchmarks for $HfO_x$-based FeFETs.",
+          "authors": [
+            "Gilad Zilberman",
+            "Mor-Mordechai Dahan",
+            "Yair Keller",
+            "Halid Mulaosmanovic",
+            "Stefan Dünkel",
+            "Johannes Müller",
+            "Sven Beyer",
+            "Eilam Yalon"
+          ],
+          "url": "http://arxiv.org/abs/2612.01721v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.01721v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-01T12:57:00Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 27.916273985615078,
+          "reason": "Matches SNN / Neuromorphic."
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "papers": [
         {
@@ -6670,138 +6730,6 @@
             "snn"
           ],
           "score": 27.87896958829365,
-          "reason": "Matches SNN / Neuromorphic."
-        }
-      ]
-    },
-    {
-      "date": "2026-08-27",
-      "papers": [
-        {
-          "id": "ccc8c3f1b35e66e6",
-          "title": "VBVR-Pro: A Scalable and Verifiable Suite for Native Visual Reasoning",
-          "abstract": "Native visual reasoning treats visual generation as the medium of reasoning itself: visual states (i.e. images and videos) are not merely inputs to be understood or outputs to be rendered, but first-class substrates for problem solving beyond language. Yet progress remains bottlenecked by the lack of scalable training tasks, reliable feedback, and controlled comparisons across generative substrates. In this work, we introduce VBVR-Pro, a closed-loop testbed that makes native visual reasoning through generation trainable, verifiable, optimizable, and experimentally controllable. 1) Task scaling. VBVR-Pro turns visual reasoning into a controlled task space of 300 procedurally generated tasks. Models trained on VBVR-Pro show strong transfer beyond the proposed suite across seven external visual reasoning benchmarks such as RISE-Video, MME-CoF-Pro, and BabyVision. 2) Verifiable rewards. VBVR-Pro provides verifiable reward scorers for task-grounded evaluation. Through a systematic study of leading MLLMs as judges, we identify recurring failure modes of the prevalent VLM-as-a-judge paradigm. In contrast, the proposed scorers are grounded in deterministic, task-specific rules, achieve fine-grained alignment with human judgments. Importantly, they serve as reliable reward signals for large-scale multi-task reinforcement learning and demonstrate stronger post-RL performance across visual reasoning tasks. 3) Mechanism study. VBVR-Pro enables controlled modality studies across more than 30 image, video, and interleaved generators. Our analysis shows that video generation remains strongest for tasks requiring persistent spatiotemporal state tracking, while interleaved generation provides a compute-efficient alternative. Critically, ablations and probing suggest the presence of vision-native trajectories that are crucial to visual reasoning. We release all data, models, scorers, and code.",
-          "authors": [
-            "Junxiang Xu",
-            "Ruisi Wang",
-            "Fanyi Pu",
-            "Maijunxian Wang",
-            "Ran Ji",
-            "Tongxi Zhou",
-            "Chenyang Gu",
-            "Jing Zuo",
-            "Hongcan Xiao",
-            "Yimeng Geng",
-            "Wanqi Yin",
-            "Wei Chen",
-            "Oscar Qian",
-            "Zhengan Yan",
-            "Ziqi Huang",
-            "Haiwen Diao",
-            "Liang Pan",
-            "Bo Li",
-            "Xiangyu Fan",
-            "Dezhi Luo",
-            "Fengyuan Yu",
-            "Zehong Zhao",
-            "Qingying Gao",
-            "Tinghui Zhu",
-            "Yilan Zhang",
-            "Jingqi Tong",
-            "Pinyuan Feng",
-            "Zhengze Jiang",
-            "Letian Wang",
-            "Ziyu Guo",
-            "Renrui Zhang",
-            "Jieneng Chen",
-            "Sonia Joseph",
-            "Constantin Venhoff",
-            "Saman Motamed",
-            "Mengyue Yang",
-            "Chandra Sripada",
-            "Alan Yuille",
-            "Philip Torr",
-            "Lvmin Zhang",
-            "Vikash Kumar",
-            "Daniel Khashabi",
-            "Nikolaus Kriegeskorte",
-            "Raphaël Millière",
-            "Vincent C. Müller",
-            "Anyi Rao",
-            "Quan Wang",
-            "Ziwei Liu",
-            "Dahua Lin",
-            "Lei Yang",
-            "Hokin Deng",
-            "Zhongang Cai"
-          ],
-          "url": "http://arxiv.org/abs/2608.26105v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.26105v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-26T17:59:51Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 27.97508566798942,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "1006e82dd7ba177f",
-          "title": "Update Disturbance-Resilient Analog ReRAM Crossbar Arrays for In-Memory Deep Learning Accelerators",
-          "abstract": "Resistive memory (ReRAM) technologies with crossbar array architectures hold significant potential for analog AI accelerator hardware, enabling both in-memory inference and training. Recent developments have successfully demonstrated inference acceleration by offloading compute-heavy training workloads to off-chip digital processors. However, in-memory acceleration of training algorithms is crucial for more sustainable and power-efficient AI, but still in an early stage of research. This study addresses in-memory training acceleration using analog ReRAM arrays, focusing on a key challenge during fully parallel weight updates: disturbances of the weight values in cross-point devices. A ReRAM device solution is presented on 350 nm silicon technology, utilizing a resistive switching conductive metal oxide (CMO) formed on a nanoscale conductive filament within a HfOx layer. The devices not only exhibit 60 ns fast, non-volatile analog switching, but also demonstrates outstanding resilience to update disturbances, enduring over 100k pulses. The disturbance tolerance of the ReRAM is analyzed using COMSOL Multiphysics simulations, modeling the filament-induced thermoelectric energy concentration that results in a highly nonlinear device responses to input voltage amplitudes. Disturbance-free parallel weight mapping is also demonstrated on the back-end-of-line integrated ReRAM array chip. Finally, comprehensive hardware-aware neural network simulations validate the potential of our ReRAM for in-memory deep learning accelerators capable of fully parallel weight updates.",
-          "authors": [
-            "Wooseok Choi",
-            "Tommaso Stecconi",
-            "Donato Francesco Falcone",
-            "Matteo Galetta",
-            "Victoria Clerico",
-            "Elisa Zaccaria",
-            "Mamidala Saketh Ram",
-            "Antonio La Porta",
-            "Folkert Horst",
-            "Daniel Jubin",
-            "Matias Senger",
-            "Marilyne Sousa",
-            "Steffen Reidt",
-            "Ralph Heller",
-            "Bernabe Linares-Barranco",
-            "Valeria Bragaglia",
-            "Bert Jan Offrein"
-          ],
-          "url": "http://arxiv.org/abs/2608.25781v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.25781v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-26T13:27:34Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.96157955026455,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "c75f9676c4a4b93c",
-          "title": "Study of Resistive Switching Dynamics and Memory States Equilibria in Analog Filamentary Conductive-Metal-Oxide/HfOx ReRAM via Compact Modeling",
-          "abstract": "Resistive Random Access Memory (ReRAM) devices offer a promising solution for next-generation non-volatile memory and neuromorphic computing systems. Yet, existing compact models fail to capture analog resistive switching behavior of ReRAM devices. This work presents an advanced physics-based compact model for analog filamentary Conductive-Metal-Oxide (CMO)/HfOx ReRAM, capable of reproducing switching characteristics over a broad range of operating conditions. Compared to the state-of-the-art, the model extends the dynamic interplay between ion migration and electron hopping, while also accounting for parasitic resistive elements. Simulations of various voltage inputs are tested to reproduce quasi-static I-V curves, SET switching kinetics under single-pulse programming conditions, and analog accumulative conductance modulation upon bipolar identical pulse streams. Additional simulations reveal the physical criterion underlying the stabilization of the CMO/HfOx-based ReRAM memory state around the equilibrium point, namely symmetry point, under pulsing conditions when a fading memory mechanism emerges. Building upon the evidence of such equilibrium stabilization under pulsing and quasi-static conditions, a procedure is established to visualize and map equilibrium memory states across different input domains. The physical model supports design optimization of switching behavior for analog neuromorphic systems and non-volatile memory architectures. It also enables accurate integrated circuit simulations with CMO/HfOx-based ReRAM technology.",
-          "authors": [
-            "Matteo Galetta",
-            "Donato Francesco Falcone",
-            "Victoria Clerico",
-            "Wooseok Choi",
-            "Stephan Menzel",
-            "Antonio La Porta",
-            "Tommaso Stecconi",
-            "Folkert Horst",
-            "Bert Jan Offrein",
-            "Valeria Bragaglia"
-          ],
-          "url": "http://arxiv.org/abs/2608.25767v1",
-          "pdfUrl": "http://arxiv.org/pdf/2608.25767v1",
-          "source": "arXiv",
-          "publishedAt": "2026-08-26T13:11:53Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.96080160714286,
           "reason": "Matches SNN / Neuromorphic."
         }
       ]
