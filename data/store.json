@@ -1,6 +1,38 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-05",
+      "papers": [
+        {
+          "id": "8c7cbc019666ec43",
+          "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+          "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with <100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
+          "authors": [
+            "Mingfei Chen",
+            "Amrita Mazumdar",
+            "Elie Aljalbout",
+            "Alperen Degirmenci",
+            "Shengze Wang",
+            "Claudia D'Arpino",
+            "Christian Jacobsen",
+            "Yashraj Narang",
+            "Eli Shlizerman",
+            "Shalini De Mello",
+            "Koki Nagano"
+          ],
+          "url": "http://arxiv.org/abs/2612.06297v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.06297v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-03T18:57:03Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.90401806630291,
+          "reason": "Matches Reinforcement Learning."
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "papers": [
         {
@@ -6600,79 +6632,6 @@
           ],
           "score": 27.76196361524471,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-08-31",
-      "papers": [
-        {
-          "id": "a91b11877c8bdb74",
-          "title": "NeuroSimDNN Modeling for Compute-in-Memory Neural Accelerators",
-          "abstract": "A placeholder candidate for NeuroSimDNN, compute-in-memory, hardware-aware training, and neuromorphic accelerator evaluation.",
-          "authors": [
-            "Seed Candidate"
-          ],
-          "url": "https://arxiv.org",
-          "source": "Seed",
-          "publishedAt": "2026-08-31T00:00:50.206Z",
-          "topics": [
-            "neurosim",
-            "snn"
-          ],
-          "score": 77.99999999917328,
-          "reason": "Matches NeuroSim / Hardware-aware DNN, SNN / Neuromorphic."
-        },
-        {
-          "id": "585033af01ae5ba1",
-          "title": "Test-Time Adaptation for Spiking Neural Networks under Domain Shift",
-          "abstract": "A placeholder candidate showing the target intersection of spiking neural networks, online adaptation, and robustness under changing deployment data.",
-          "authors": [
-            "Seed Candidate"
-          ],
-          "url": "https://arxiv.org",
-          "source": "Seed",
-          "publishedAt": "2026-08-31T00:00:50.206Z",
-          "topics": [
-            "snn",
-            "tta"
-          ],
-          "score": 69.99999999917328,
-          "reason": "Matches SNN / Neuromorphic, Test-Time Adaptation."
-        },
-        {
-          "id": "3e626f846991f87f",
-          "title": "Hardware-Aware Early Exit Networks for Adaptive Inference",
-          "abstract": "A placeholder candidate covering dynamic neural networks, conditional computation, latency control, and energy-aware deployment.",
-          "authors": [
-            "Seed Candidate"
-          ],
-          "url": "https://arxiv.org",
-          "source": "Seed",
-          "publishedAt": "2026-08-31T00:00:50.206Z",
-          "topics": [
-            "early_exit",
-            "dvfs"
-          ],
-          "score": 69.99999999917328,
-          "reason": "Matches Network Early Exit, DVFS / Energy."
-        },
-        {
-          "id": "729df0c5b1b17049",
-          "title": "Reinforcement Learning based DVFS for Energy-Efficient Neural Inference",
-          "abstract": "A placeholder candidate for policy-driven dynamic voltage frequency scaling during neural network inference on edge systems.",
-          "authors": [
-            "Seed Candidate"
-          ],
-          "url": "https://arxiv.org",
-          "source": "Seed",
-          "publishedAt": "2026-08-31T00:00:50.206Z",
-          "topics": [
-            "rl",
-            "dvfs"
-          ],
-          "score": 53.99999999917328,
-          "reason": "Matches Reinforcement Learning, DVFS / Energy."
         }
       ]
     }
