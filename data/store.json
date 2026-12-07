@@ -1,6 +1,95 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-07",
+      "papers": [
+        {
+          "id": "b5ca490e5e8cf8ec",
+          "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+          "abstract": "A key problem in neuroscience is understanding how cognitive function emerges from the dynamics of neural circuits. While classical Spiking Neural Networks (SNNs) provide a viable, biologically-based template for modeling these dynamics, their value can emerge only through comparisons to experimental data. Here, we present NeuroLoom, an open-source, customizable framework to design, validate, and analyze models of cortical microcircuits against experimental data. NeuroLoom provides a complete end-to-end workflow that incorporates a model library of standard neurons and synapses and programmatic access to the Allen Brain Observatory experimental recordings through the AllenSDK, making it simple to construct, fit, and analyze model microcircuits. We demonstrate the capabilities of the framework through a pilot experiment in which a cortical microcircuit model of adaptive exponential integrate-and-fire (AdEx) neurons is constrained and validated against in-vivo electrophysiology recordings from the mouse visual cortex. The framework additionally contains runnable examples of important cortical phenomena, including models of synaptic plasticity, cognitive performance, and neuromodulation, making NeuroLoom a step towards building stronger, verifiable models of the brain, and is an extensible, interpretable framework to facilitate advancing interdisciplinary research.",
+          "authors": [
+            "Sunkalp Chandra",
+            "Gautham Korrapati",
+            "Dheeraj Chintapalli",
+            "Seungyong Yang",
+            "Saketh Satti",
+            "Jainish H. Patel"
+          ],
+          "url": "http://arxiv.org/abs/2612.06896v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.06896v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-04T05:33:03Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 35.7935034499008,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "175d34119bb50985",
+          "title": "Surrogate Loss Gradient Descent in Variational Inequalities with Linear Approximation",
+          "abstract": "Surrogate losses to approximate principled updates in prediction space have been instrumental to the success of scaling function approximation in reinforcement learning. These methods approximate prediction space updates with an optimization inner-loop that takes a fixed number of gradient steps on a surrogate loss. Despite their prevalence, existing theory and practice are disconnected with respect to the number of gradient steps. In this paper, we focus on the linear approximation case to derive sharp guarantees with a finite number of gradient steps on a surrogate loss. It provides a new unified approach that naturally connects the mean-path analysis of TD and LSPE, which correspond to both extremes from one step to an infinite number of inner steps, and have been previously analysed with different techniques. Our analysis, however, gives precise insight into the compute-optimal number of gradient steps $k^\\star$, which in practice is often larger than 1 but far from $k=+\\infty$. We formally show how $k^\\star$ depends on problem-specific parameters such as condition numbers in prediction and feature spaces, as well as the constant cost of setting up the surrogate loss, and show that choosing such $k^\\star$ improves overall complexity.",
+          "authors": [
+            "Ryan D'Orazio",
+            "Sadhana Anand",
+            "Ioannis Mitliagkas",
+            "Gauthier Gidel"
+          ],
+          "url": "http://arxiv.org/abs/2612.06909v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.06909v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-04T05:48:11Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.794254111276455,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "4edd7fd7347f5c12",
+          "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+          "abstract": "Reliable action execution is increasingly important for task-oriented agents. Therefore, action-conditioned world models (AWMs) have been proposed to predict action outcomes for planning. Unfortunately, the environment dynamics in practical applications are usually changed, which makes it difficult for the agent to achieve adaptation during the employment time. Existing methods address this issue by continually recalibrating transition predictions from the observation under historical actions. However, indiscriminately applying an executed action would not attribute the accurate effect of environmental dynamics on the current state. To address this problem, we propose \\textbf{PAIRS}, a test-time adaptation framework that applies \\emph{executed counterfactual supervision} to adapt action selection under changed dynamics. Specifically, we apply the potential outcomes framework to compare alternative action sequences by executing them from the same restored decision context. Subsequently, we convert their measured outcome differences into preferences and then train a lightweight policy adapter while keeping the pretrained world model and base controller fixed. Overall, \\textbf{PAIRS} learns reusable action corrections from paired task outcomes, avoiding repeated alternative executions at subsequent decisions. Across eight tasks, \\textbf{PAIRS} achieves state-of-the-art average success among the compared AWM adaptation methods under changed dynamics, improving over frozen control by $13.2$ percentage points ($31.0\\%$ relative) while largely preserving nominal-task performance. Code is available at \\href{https://github.com/Pegasus1012/PAIRS}{\\textcolor{blue}{https://github.com/Pegasus1012/PAIRS}}",
+          "authors": [
+            "Hanrui Xu",
+            "Zongji Yu",
+            "Bo Peng",
+            "Yingjun Shang",
+            "Run Liu",
+            "Chen Gong",
+            "Chaochao Lu"
+          ],
+          "url": "http://arxiv.org/abs/2612.06903v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.06903v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-04T05:41:43Z",
+          "topics": [
+            "tta"
+          ],
+          "score": 27.79393334408069,
+          "reason": "Matches Test-Time Adaptation."
+        },
+        {
+          "id": "8739af356b4a2177",
+          "title": "Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning",
+          "abstract": "We present a stochastic computing framework to efficiently implement nonlinear neuron activations in mixed-signal hardware using a sampled bipolar state drawn by comparing neuron preactivations to a noisy threshold. In expectation, the nonlinearity in the activation realized by this state converges to the cumulative density function (CDF) of the underlying noise distribution. Leveraging the cumulant identity of exponential family distributions, we show that computing the XOR between successive samples of these bipolar states in expectation yields the exact derivative of the activation, as the product of the cumulative probability and its complement. These samples can thus be combined for inference in the forward direction, and gradient estimation in the back-propagating direction. We demonstrate this Samples-All-the-WaY (SAWY) framework on multi-layer networks with dense linear weights, as can be implemented by analog crossbar arrays, and various effective nonlinearities including (clipped) ReLU, sigmoids and softmax-variants, all implemented by appropriately shaping the input-referred noise distribution of a simple comparator. Together, these advances facilitate robust low-complexity realization of in-memory computing systems for general AI at the edge by reducing all inter-layer processing and communication to reconfigurable binary operations that act on noisy samples of analog threshold variables. Exploiting intrinsic thermal noise as a source of entropy could thus offer a path towards a mixed-signal realization of thermodynamic computing that approaches fundamental limits of noise-energy efficiency.",
+          "authors": [
+            "Vikrant Jaltare",
+            "Johannes Leugering",
+            "Gert Cauwenberghs"
+          ],
+          "url": "http://arxiv.org/abs/2612.06739v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.06739v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-04T02:46:13Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.78522798693783,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "papers": [
         {
@@ -6493,98 +6582,6 @@
           ],
           "score": 27.909509528769842,
           "reason": "Matches Test-Time Adaptation."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-02",
-      "papers": [
-        {
-          "id": "5a779f4726cb4f5b",
-          "title": "The Rise of Verbal Reinforcement Learning",
-          "abstract": "Natural language is emerging as a primary feedback channel for improving language agents, capable of conveying intent, preferences, and causal structure in forms interpretable by both humans and modern language models. We call this paradigm Verbal Reinforcement Learning (VRL) and offer the first unified account of it. We organize the field around a single axis, \\textit{when} verbal feedback takes effect in an agent's lifecycle and \\textit{what} it modifies, yielding three pillars: (1) \\textbf{Language as Grounding Signal}, where language defines the task itself by specifying goals, states, and reward structures; (2) \\textbf{Language as Deliberative Feedback}, where natural language guides reasoning at test time without the need to update model parameters; (3) \\textbf{Language as Learning Signal}, where language-based feedback shapes model parameters through training. Within each pillar, we synthesize representative work, distinguish key subcategories of approaches, and outline the distinct role language plays in shaping agent behavior. Together, this taxonomy shows how verbal reinforcement is reshaping agent development, while also defining the challenges and opportunities for building more capable and aligned agents.",
-          "authors": [
-            "Kshitij Tayal",
-            "Arun Sharma",
-            "Genta Indra Winata",
-            "Anirban Das",
-            "Sambit Sahu"
-          ],
-          "url": "http://arxiv.org/abs/2609.01597v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.01597v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-01T17:58:18Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 27.911614153439153,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "4b978afa39837723",
-          "title": "A Benchmark for Vehicle Attribute Classification in Cross-Domain Surveillance Scenarios",
-          "abstract": "Vehicle attribute analysis is a key component of Intelligent Transportation Systems (ITS), supporting applications such as vehicle identification, traffic monitoring, and forensic investigation. However, models trained under controlled conditions often degrade in real surveillance scenarios due to changes in viewpoint, occlusion, illumination, and sensor characteristics. This paper introduces Unconstrained Vehicle Identification Benchmark (UVIB), a benchmark for evaluating three operational vehicle-analysis tasks: front/rear orientation, occlusion-related suitability for Vehicle Make and Model Recognition (VMMR), and color clarity. The benchmark contains 84,835 vehicle images from seven public Brazilian datasets, grouped into surveillance and general acquisition domains, with unified binary annotations that were not jointly available in the original sources. Four representative architectures, EfficientNetV2-S, ResNet-50, ViT/B-16, and YOLO11s-cls, are evaluated under mixed-domain, cross-domain, and cross-dataset protocols. The results show that domain shift has a stronger impact than architecture choice, with substantial degradation in cross-domain settings, especially for VMMR suitability and color clarity. While orientation generalizes more reliably, VMMR suitability remains affected by class imbalance and ambiguous occlusions, and color clarity is highly sensitive to illumination and sensor modality. These findings highlight the need for benchmarks and evaluation protocols that explicitly measure operational robustness beyond standard in-domain accuracy. The proposed benchmark is publicly available at https://github.com/UFPR-IPASP-PR/uvib-vehicle-attributes/.",
-          "authors": [
-            "Sergio M. Silva",
-            "Otavio T. Remer",
-            "Gabriel E. Lima",
-            "Lucas Wojcik",
-            "Rayson Laroca",
-            "David Menotti"
-          ],
-          "url": "http://arxiv.org/abs/2609.01584v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.01584v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-01T17:48:10Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.911111507936507,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "7e18309dbe07ec28",
-          "title": "ASSERT: Adaptive Stochastic Sampling for Robust Diffusion Models on Analog Compute-in-Memory Hardware",
-          "abstract": "Diffusion models achieve strong image generation quality but incur high iterative denoising costs. Analog compute-in-memory (CIM) can accelerate matrix-vector multiplications, yet spatial memory variations perturb weights and accumulate during sampling. Unlike conventional neural networks, diffusion models' temporal sensitivity to hardware noise remains underexplored. We investigate diffusion inference using a noise model calibrated and validated against measurements collected from multiple physical CIM chips. Our results show that the early, high-noise denoising stage is substantially more vulnerable than the final refinement stage. A first-order trajectory analysis attributes this behavior to the repeated propagation of correlated prediction errors induced by a fixed hardware mapping. Based on this observation, we propose ASSERT, a training-free sampler that uses higher stochasticity early and smoothly transitions to deterministic denoising. The injected stochasticity changes subsequent activation trajectories and thereby reduces their alignment with persistent spatial errors. Across the evaluated settings, ASSERT achieves up to 2.58$\\times$ lower FID than deterministic DDIM on high-resolution datasets and 7.68$\\times$ lower FID in the CIFAR-10 step-count study, without changing model parameters or the number of network evaluations.",
-          "authors": [
-            "Yuannuo Feng",
-            "Yizhe Chen",
-            "Wenshuai Yao",
-            "Yuxin Xie",
-            "Ngai Wong",
-            "Wenyong Zhou",
-            "Wang Kang"
-          ],
-          "url": "http://arxiv.org/abs/2609.00955v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.00955v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-01T09:13:10Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.885565873015874,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "a224cdb528933a76",
-          "title": "FALCON: Fault-Tolerant Magnetic Tunnel Junction-Based In-Memory Stochastic Architecture for Reliability-Critical Edge AI Applications",
-          "abstract": "As modern data-centric applications such as neural inference and sensor-edge analytics expand, they increasingly encounter the von Neumann memory wall, suffering from excessive data movement overhead and stringent energy constraints. In-Memory Computing (IMC) utilizing emerging non-volatile technologies, such as Magnetic Tunnel Junctions (MTJs), promises to mitigate these bottlenecks. However, conventional binary radix-based IMC architectures suffer from excessive vulnerability to process-induced variations, restricted operating margins, and thermal noise. To bridge the gap between energy efficiency and computational reliability, this work proposes FALCON, a fault-tolerant, MTJ-based in-memory arithmetic architecture integrated with Stochastic Computing (SC). By encoding numerical values into uniform bit-streams, SC naturally absorbs localized soft errors and enables the execution of an essential suite of arithmetic operations using highly compact logic primitives directly within the memory arrays. FALCON integrates a deterministic bit mapping mechanism with reconfigurable logic-in-memory (LIM) structures, eliminating the need to transfer data to external processors or area- and power-hungry random number generators. Experimental results using 14 nm FinFET technology validate the correct functionality of FALCON even under aggressive voltage scaling, severe process variation, and noise injection levels up to 30%, making it a robust framework for reliability-critical edge AI applications. We investigate the proper functionality of FALCON on morphological closing as a realistic noise-tolerant image processing case study.",
-          "authors": [
-            "Farzad Razi",
-            "Mehran Moghadam",
-            "Sercan Aygun",
-            "M. Hassan Najafi",
-            "Marc Riedel"
-          ],
-          "url": "http://arxiv.org/abs/2609.00701v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.00701v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-01T04:22:25Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.87114375,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
     }
