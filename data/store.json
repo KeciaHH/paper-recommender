@@ -1,6 +1,125 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-09",
+      "papers": [
+        {
+          "id": "bd2fed5ab0bc6ae3",
+          "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
+          "abstract": "Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation. Trained with local learning rules, SNNs are well suited for online and on-chip learning, as they avoid the global error backpropagation and extensive memory access required by conventional artificial neural networks (ANNs) training. A recently proposed feedback-control optimizer (FCO) showed that SNNs trained with local feedback signals can reach competitive performance on classification tasks. However, its demonstrations were restricted to single-layer networks, and extending the local feedback signal to deeper SNNs with complex neuronal dynamics remains an open problem. In this work, we propose a two-stage pipeline: a recurrent SNN with adaptive neurons is pretrained offline with backpropagation through time (BPTT), and its readout is then adapted on chip with the feedback-control optimizer (FCO). We evaluate the pipeline on event-based temporal benchmarks and assess its compatibility with neuromorphic hardware implementations under low-precision weights and device mismatch. The hybrid pipeline shows strong resilience to both: FCO adaptation recovers most of the accuracy lost to aggressive post-training quantization and keeps accuracy stable across mismatch levels at which the frozen pretrained network degrades strongly, while substantially reducing the variability of accuracy under simulated device mismatch. In a simulated post-deployment scenario, the pipeline further adapts to new data samples absent from training using only a few samples per class. By combining offline-learned temporal representations with local on-chip readout adaptation, the pipeline provides a practical route toward neuromorphic hardware implementation and edge deployment.",
+          "authors": [
+            "Xingshuo Wen",
+            "Mingjay Yang",
+            "Michael Schiek",
+            "John-Paul Strachan"
+          ],
+          "url": "http://arxiv.org/abs/2612.13175v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.13175v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-08T13:31:52Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 43.9502185978836,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "1714a1d6d3873646",
+          "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+          "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
+          "authors": [
+            "Mengting Chen",
+            "Zuan Gao",
+            "Taihang Hu",
+            "Yefeng Shen",
+            "Xingjian Wang",
+            "Zhao Wang",
+            "Zhengtao Wu",
+            "Hao Yan",
+            "Ge Wu",
+            "Hao Sun",
+            "Tao Liu",
+            "Yaqi Cai",
+            "Wei Li",
+            "Bo Zheng"
+          ],
+          "url": "http://arxiv.org/abs/2612.13700v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.13700v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-08T18:59:55Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.966490919312168,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "0c74f592235864e4",
+          "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+          "abstract": "Vision-Language-Action (VLA) models provide a unified interface for translating visual observations and natural-language instructions into robot manipulation. However, deploying VLA models on resource-constrained embedded platforms introduces computational and timing constraints that can affect closed-loop task performance. Evaluating inference efficiency alone is therefore insufficient to characterize their behavior during robotic execution. We propose VLA-HIL, a closed-loop Hardware-in-the-Loop (HIL) framework that integrates physical embedded computing hardware with physics-based robotic simulation. The framework enables joint evaluation of inference latency, energy consumption, task success, motion smoothness, and collision occurrence under realistic hardware constraints. We implement VLA-HIL using NVIDIA Isaac Sim and evaluate SmolVLA on grasping and pushing tasks with an NVIDIA Jetson Orin NX, including different CPU-GPU frequency configurations and a high-performance hardware baseline. Experimental results demonstrate the importance of jointly evaluating computational efficiency, hardware constraints, and robotic task outcomes when deploying VLA policies on embedded platforms. The source code is available at https://anonymous.4open.science/r/VLA_HIL-4886/",
+          "authors": [
+            "Chen Wu",
+            "Amirhossein Nourian",
+            "Yubai Wei",
+            "Hashem Haghbayan"
+          ],
+          "url": "http://arxiv.org/abs/2612.13613v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.13613v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-08T18:04:42Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.963751997354496,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        },
+        {
+          "id": "62e74808b3a93f8b",
+          "title": "A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object simplification",
+          "abstract": "Neuromorphic computing offers an energy-efficient route for processing temporal information, and has been applied widely, especially in situations where encoding and decoding temporal information are needed. However, its potential in motion perception is yet to be fully discovered and conventional methods such as optical flow usually require huge computing power and fail under changing illumination, making implementation on edge devices difficult. To solve this bottleneck, we have designed a perception pipeline that includes a YOLO detector, a short-term memory layer and a Hybrid-m neural network, whose stages can be trained separately on different datasets. The mechanism and capacity of short-term memory on motion encoding are tested on a series of Moving-MNIST-based datasets, revealing the advantages of short-term memory in processing temporal and spatial information: the encoder classifies motion direction with 99.75% accuracy, and removing the short-term memory collapses it (11x). Further, we confirm that this pipeline produces robust results in regressing the radial and tangential velocity of vehicles under illumination shifts and sensor noise in driving scenes: radial MAE degrades by 70-119% where optical flow degrades by over 400%, and the tangential estimate stays immune; system-wide, the pipeline reduces energy by 75% and parameters by 47% relative to the optical-flow baseline.",
+          "authors": [
+            "Jiuxuan Tang",
+            "Jingli Liu",
+            "Kezhou Yang"
+          ],
+          "url": "http://arxiv.org/abs/2612.13143v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.13143v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-08T13:15:38Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 27.949413373015872,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "09096ca0b51f339d",
+          "title": "Period-Engineered HfO$_2$/ZrO$_2$ Nanolaminates for BEOL-Compatible WO$_x$-Integrated Ferroelectric Capacitors",
+          "abstract": "Ferroelectric HfO$_2$/ZrO$_2$ capacitors integrated into a WO$_x$-based platform are promising building blocks for BEOL-compatible in-memory computing. Alternating HfO$_2$ and ZrO$_2$ sublayers in a nanolaminate rather than a solid solution configuration can shift the balance among competing crystallographic phases and modify the ferroelectric response. Here we compare three HfO$_2$/ZrO$_2$ growth configurations with the same total thickness ($\\approx$ 10 nm), electrode stack and millisecond flash-lamp annealing conditions: a solid-solution HZO reference (SS), a fine-period nanolaminate (NL1, 0.5 nm sublayers), and a coarse-period nanolaminate (NL2, 1.7 nm sublayers). The electrical response was nonmonotonic: NL1 reached $2P_r=36.1$ $μ$C cm$^{-2}$, approximately 25% above SS at comparable coercive fields, whereas NL2 fell 15% below SS. The NL1 advantage also appeared in the capacitive response: its capacitive memory window was 66% larger than that of SS at a common subcoercive bias. Grazing-incidence X-ray diffraction showed that NL1 had an approximately 10% narrower main HZO diffraction peak and a less pronounced monoclinic shoulder than SS, providing structural evidence of a modified crystalline microstructure alongside the enhanced electrical response. All configurations retained measurable polarization windows through $10^{8}$ stress cycles. These results identify the nanolaminate period as an effective process parameter for this WO$_x$-integrated platform, with fine-period nanolaminates improving polarization and capacitive modulation.",
+          "authors": [
+            "Elisa Zaccaria",
+            "Valeria Bragaglia",
+            "Marilyne Sousa",
+            "Natalie Wende",
+            "Maxime Saillen",
+            "Donato Francesco Falcone",
+            "Antonio La Porta",
+            "Bert Jan Offrein",
+            "Saketh Ram Mamidala"
+          ],
+          "url": "http://arxiv.org/abs/2612.12871v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.12871v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-08T10:15:59Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.94050216269841,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "papers": [
         {
@@ -6842,134 +6961,6 @@
             "snn"
           ],
           "score": 27.80690386491402,
-          "reason": "Matches SNN / Neuromorphic."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-04",
-      "papers": [
-        {
-          "id": "7226e2b166f02fc3",
-          "title": "SENTINEL-RL: Offloading Topological Reasoning from LLM Agents in the Security Operations Center",
-          "abstract": "Large language model (LLM) agents are increasingly proposed as autonomous SOC analysts, but two limitations make them unreliable at enterprise scale: a finite context window cannot hold a multi-thousand-host authentication graph, and free-form generation offers no guarantee that a recommended containment action is consistent with the topology it operates on. We present Sentinel-RL, an agentic-SOC architecture that decouples topological reasoning from semantic reasoning: a heterogeneous graph attention encoder summarizes the live authentication subgraph into a fixed-dimensional state, a Proximal Policy Optimization (PPO) policy maps this state to a constrained set of investigative actions, and an LLM agent loop is restricted to consuming the policy's recommendations and producing analyst-readable narratives gated by a critic. We instantiate the system on the LANL Comprehensive, Multi-Source Cyber-Security Events dataset and the Indiana University Quartz HPC cluster, reporting four results: (i) a two-phase CREATE ingestion pattern loads a 24M-edge authentication subgraph into Neo4j in 14.2 minutes on a single 32-core node, roughly 24x faster than the canonical MERGE-based pipeline; (ii) a sliding-window alert engine reliably trips a 25-event/10-second threshold in <=2.5 s across 50 trials; (iii) PPO training over 200 iterations converges to a mean episodic return of 8.74+/-0.31, with held-out precision of 0.91 and recall of 0.87 on labeled red-team events; and (iv) the integrated containment loop completes a full detect-investigate-recommend-human-approve cycle in a median of 6.3 s. We contribute a reusable engineering pattern (the hot-node deadlock workaround), a portable HPC deployment pattern (anchor-node co-location), and an enterprise-readiness analysis covering false-positive economics, reversibility guarantees, audit compliance, and the human-approval boundary.",
-          "authors": [
-            "Uday Vallabhaneni",
-            "Cassie L. Cagwin",
-            "David J. Wild"
-          ],
-          "url": "http://arxiv.org/abs/2609.04159v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04159v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:49:12Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 27.911601254133597,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "6e14a57751fcb696",
-          "title": "Efficient Test-Time Adaptation through Human-AI Interaction",
-          "abstract": "AI agents are trained on population-scale data to encode broad capabilities spanning those of many practitioners. Yet the artifacts they produce rarely meet the personal bar professionals need to stake their reputation on. On realistic, open-ended tasks where success criteria are heterogeneous and insufficiently documented, individual expertise lives precisely in the elevation and departure from the average. In practice, iterative human-agent interaction surfaces criteria that users cannot fully specify up front, yet apply repeatedly across tasks. We argue this cross-session interaction data is a rich, underused signal for closing the gap to individual expertise. In this work, we propose test-time adaptation through human-agent interaction (TAHI), which integrates these signals into agent context and weights, and crystallizes each user's training and evaluation criteria via an evolving rubric module. We adapt agents to 30 individuals in two high-utility domains, writing and visual creation, on a total of 600 tasks. Our agents improve solo task success by 4.5-20.9% within only tens of tasks. Meanwhile, our evolving rubric module serves as a scalable annotation tool, creating evaluation rubrics that catch 16.0-22.3% more failures than those from LMs or humans alone. While agents are adapted towards individuals, we show these personalized agents also produce improvements in success of up to 8.8% that generalize across users.",
-          "authors": [
-            "Zora Zhiruo Wang",
-            "Apurva Gandhi",
-            "Rulin Shao",
-            "Aspen Chen",
-            "Jonas Mueller",
-            "Zhiqi Liang",
-            "Jett Chen",
-            "Michael Ryan",
-            "Qianou Ma",
-            "Luxi He",
-            "Zhoujun Cheng",
-            "Andre He",
-            "Seungone Kim",
-            "Jiayi Geng",
-            "Mingqian Zheng",
-            "Weiwei Sun",
-            "Zheyuan Zhang",
-            "Xinran Zhao",
-            "Yike Wang",
-            "Abe Hou",
-            "Liwei Jiang",
-            "Pang Wei Koh",
-            "Diyi Yang",
-            "Graham Neubig",
-            "Daniel Fried"
-          ],
-          "url": "http://arxiv.org/abs/2609.04141v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04141v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:33:18Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.91081256365741,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "a0fd337ec76460c1",
-          "title": "Hardware-Aware FP4 FlashAttention-4",
-          "abstract": "Blackwell's 4-bit floating-point (FP4) tensor cores do not automatically make attention faster because softmax conversion and on-chip dependencies dominate once its matrix products shrink. We address this with \\emph{Direct-P} for noncausal inference and a causal path that passes the forward quantization directly into backward. Direct-P maps scores directly to FP4 probabilities and reaches up to 2.13$\\times$ the bfloat16 (BF16) forward throughput on an NVIDIA GB200. The causal path reconstructs probabilities from saved quantized queries and keys and uses 8-bit floating-point (FP8) gradient operands, accelerating a complete single-GPU 8-billion-parameter update by up to 1.14$\\times$. Matched distributed training retains FP8 probabilities and values; every tested MXFP4 probability/value training trajectory diverges.",
-          "authors": [
-            "Robert Hu"
-          ],
-          "url": "http://arxiv.org/abs/2609.04105v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04105v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:12:35Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.909784951223546,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "0f4fcf06ef42c39d",
-          "title": "High-Throughput Computational Discovery of Inverted Resistive Switching in Two-Dimensional Materials",
-          "abstract": "Atomristors, non-volatile resistive switching devices based on two-dimensional (2D) monolayers, are promising building blocks for energy-efficient memory and neuromorphic computing. However, their design remains restricted to a few materials such as MoS2 and h-BN, limiting functional diversity and design flexibility. Here, a high-throughput computational framework combining density functional theory, machine-learning molecular dynamics, and quantum transport simulations screens about 2,900 exfoliable monolayers for vacancy-mediated resistive switching, identifying 17 thermally stable candidates in two mechanistically distinct classes. In Class 1 monolayers, such as GaS, Au adsorption at the native vacancy introduces conducting states, switching the insulating monolayer from a high- to a low-resistance state (HRS-to-LRS). Class 2 monolayers, comprising ionically bonded metal oxyhalides and nitrohalides such as BiOCl, exhibit previously unreported inverted switching. Vacancy-released electrons delocalize and push the Fermi level into the conduction band, placing the device natively in the LRS; Au adsorption re-localizes these carriers and returns the Fermi level to the gap, driving LRS-to-HRS switching. Quantum transport simulations confirm both mechanisms, while migration-barrier calculations identify the electrode-2D separation as a key parameter governing Au migration and the resistance window. These findings expand the atomristor landscape and establish complementary switching as a design paradigm for multifunctional memory and neuromorphic hardware.",
-          "authors": [
-            "Sanchali Mitra",
-            "Arnab Kabiraj",
-            "Benjamin W. J. Chen",
-            "Han Zhang",
-            "Haiyu Meng",
-            "Shi-Jun Liang",
-            "C. S. Lau",
-            "Lei Shen",
-            "Lain-Jong Li",
-            "Kah-Wee Ang",
-            "Yee Sin Ang"
-          ],
-          "url": "http://arxiv.org/abs/2609.03578v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.03578v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T09:27:20Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.886707074239418,
-          "reason": "Matches SNN / Neuromorphic."
-        },
-        {
-          "id": "6b7aa3c57f00dcb1",
-          "title": "Lngram v2: Latent N-Gram Memory with Interpretable Discrete Representations",
-          "abstract": "Transformers lack a native lookup mechanism, requiring repeated dense computation to recognize and reuse local static patterns. Lngram v1 introduces tokenizer-independent conditional memory through discrete latent n-gram addressing, but its memory capacity is coupled with the backbone width, limiting scalability due to high parameter and activation costs. We propose Lngram v2, which decouples the number of routes, memory dimension, and backbone width, and introduces a context-aware grouped-query attention readout to scale memory capacity independently. A zero-value Sink and counterfactual surrogate gradients further improve readout selectivity and routing trainability while preserving hard discrete addressing. Experiments across vision--language models (VLMs) of different scales show consistent improvements, including successful scaling to a 30B-parameter model. Compared with Lngram v1, Lngram v2 substantially reduces both total and activated memory parameters while maintaining or improving language modeling performance. Further analysis shows that its discrete IDs preserve substantial semantic structure of continuous hidden states, enabling semantic recovery from IDs alone and stable ID--semantic associations across datasets. These results establish Lngram v2 as an efficient and scalable latent conditional memory mechanism whose discrete addresses also provide a structured interface for analyzing internal model representations.",
-          "authors": [
-            "Yunao Zheng",
-            "Bin Wen",
-            "Xiaojie Wang"
-          ],
-          "url": "http://arxiv.org/abs/2609.03426v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.03426v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T06:33:23Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.878078602017197,
           "reason": "Matches SNN / Neuromorphic."
         }
       ]
