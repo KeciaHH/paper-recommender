@@ -1,6 +1,106 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-10",
+      "papers": [
+        {
+          "id": "b9491febbdbe0eba",
+          "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+          "abstract": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage. Our results highlight the importance of learning not just what to see, but what to remember for personal AI agents.",
+          "authors": [
+            "Thao Nguyen",
+            "Viet Nguyen",
+            "Krishna Kumar Singh",
+            "Eli Shechtman",
+            "Alexei A. Efros",
+            "Yong Jae Lee",
+            "Yuheng Li"
+          ],
+          "url": "http://arxiv.org/abs/2612.15489v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.15489v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-09T18:59:28Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.9552083655754,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "374f4bb60dd74195",
+          "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+          "abstract": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, performed directly in the representation space of a 3D foundation model. Our key insight is that this space inherently supports both identifying the distractor-corrupted tokens and retrieving the occluded content from other views. DiFF3R learns a flow-matching model that transports the features of each view toward their distractor-free counterparts, requiring no distractor masks at inference. A novel-view synthesis branch and distractor-aware supervised contrastive loss aid cross-view completion, while token-wise adaptive inference enables efficient sampling. We also construct Distract3D, a paired clean-distractor dataset where inserted objects act as transient distractors or as static objects, forcing the model to distinguish them by cross-view consistency. Experiments on real-world distractor benchmarks demonstrate the effectiveness of DiFF3R.",
+          "authors": [
+            "Yeji Choi",
+            "Paul Hyunbin Cho",
+            "Claire Kim",
+            "Jaewon Min",
+            "Jin Hyeon Kim",
+            "Jihye Park",
+            "Hyunhee Park",
+            "Park Min Kyu",
+            "Hyungju Chun",
+            "Jeany Son",
+            "Seungryong Kim"
+          ],
+          "url": "http://arxiv.org/abs/2612.15485v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.15485v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-09T18:58:13Z",
+          "topics": [
+            "early_exit"
+          ],
+          "score": 27.95514636160714,
+          "reason": "Matches Network Early Exit."
+        },
+        {
+          "id": "f32db26f66adb79f",
+          "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+          "abstract": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. However, these models, particularly their cell classification performance, often degrade under domain shift. While supervised fine-tuning can mitigate this issue, it requires costly pathologist annotations. To address this limitation, we propose a lightweight unsupervised domain adaptation (UDA) framework, CellUDA, to improve cross-dataset cell classification. Built upon the mean-teacher paradigm, our method operates directly on cell-instance embeddings, introducing embedding space augmentations and a pseudo-label filtering strategy for selective consistency-weighted learning. These ideas enable more robust domain adaptation with minimal computational overhead and no additional annotations in the new domain. We evaluate our approach on multiple public benchmarks, including CoNSeP, BRCA-M2C, and PanopTILs. Across diverse transfer settings, CellUDA improves macro-F1 score by up to 5.6% over the best baseline, while at the same time speeding up training by at least 5x and reducing peak GPU memory usage by 10-40 GB compared with other UDA baselines. Our code is available at https://github.com/hp10086/CellUDA.",
+          "authors": [
+            "Haipeng Zhao",
+            "Shahira Abousamra",
+            "Meilong Xu",
+            "Aniruddha Ganguly",
+            "Michael L. Miller",
+            "Chao Chen"
+          ],
+          "url": "http://arxiv.org/abs/2612.15465v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.15465v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-09T18:49:29Z",
+          "topics": [
+            "tta"
+          ],
+          "score": 27.95471316054894,
+          "reason": "Matches Test-Time Adaptation."
+        },
+        {
+          "id": "5250b639c15d6501",
+          "title": "Software Techniques to Accelerate Sparse Layers in Very Large Embedding Models",
+          "abstract": "Large Embedding Models (LEMs) are critical for industrial-scale recommendation and personalization systems. These models work on embedding tables that can reach several terabytes in size. While high-level hardware-agnostic scaling techniques such as enhanced sharding, caching, and improving representational capacity are effective to a degree, they fail to address the intrinsic low-level compute, memory, and communication bottlenecks that arise. To accelerate these workloads, domain-specific hardware are used such as the Google TPU which includes a sparsity-focused machine learning core (SparseCore). However, the irregular, dynamic access patterns of production LEMs still frequently overwhelm strict, cost-optimized silicon constraints and necessitate hardware-aware software optimization techniques. We provide a production-scale exploration of the emergent bottlenecks of sparse LEM workloads and a pragmatic synthesis of foundational compiler optimizations we implemented, tailored to the architecture of the Google TPU SparseCore. These optimizations include (a) dynamic window pipelining and vector splitting to optimize scratchpad and high bandwidth memory utilization, (b) mod-sharding and novel LEM-aware scheduling to avoid \"hot\" vector clustering on single chips, and (c) tile-shared work queues to avoid tail latencies. By deploying these techniques across a diverse set of Google-scale production LEM workloads, we demonstrate a 2.3x performance improvement in step time. Our work provides insight into real-world, production-scale sparse workloads and details the SparseCore architecture-aware compiler optimizations we implemented, demonstrating substantial performance improvements.",
+          "authors": [
+            "Ji Kim",
+            "Anlun Xu",
+            "Peitian Pan",
+            "Amanda Liu",
+            "Pankaj Kanwar",
+            "Josh Varty",
+            "Arpith Chacko Jacob"
+          ],
+          "url": "http://arxiv.org/abs/2612.15081v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.15081v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-09T14:40:54Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.94238263806217,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "papers": [
         {
@@ -6833,134 +6933,6 @@
             "snn"
           ],
           "score": 27.735802638888888,
-          "reason": "Matches SNN / Neuromorphic."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-05",
-      "papers": [
-        {
-          "id": "7226e2b166f02fc3",
-          "title": "SENTINEL-RL: Offloading Topological Reasoning from LLM Agents in the Security Operations Center",
-          "abstract": "Large language model (LLM) agents are increasingly proposed as autonomous SOC analysts, but two limitations make them unreliable at enterprise scale: a finite context window cannot hold a multi-thousand-host authentication graph, and free-form generation offers no guarantee that a recommended containment action is consistent with the topology it operates on. We present Sentinel-RL, an agentic-SOC architecture that decouples topological reasoning from semantic reasoning: a heterogeneous graph attention encoder summarizes the live authentication subgraph into a fixed-dimensional state, a Proximal Policy Optimization (PPO) policy maps this state to a constrained set of investigative actions, and an LLM agent loop is restricted to consuming the policy's recommendations and producing analyst-readable narratives gated by a critic. We instantiate the system on the LANL Comprehensive, Multi-Source Cyber-Security Events dataset and the Indiana University Quartz HPC cluster, reporting four results: (i) a two-phase CREATE ingestion pattern loads a 24M-edge authentication subgraph into Neo4j in 14.2 minutes on a single 32-core node, roughly 24x faster than the canonical MERGE-based pipeline; (ii) a sliding-window alert engine reliably trips a 25-event/10-second threshold in <=2.5 s across 50 trials; (iii) PPO training over 200 iterations converges to a mean episodic return of 8.74+/-0.31, with held-out precision of 0.91 and recall of 0.87 on labeled red-team events; and (iv) the integrated containment loop completes a full detect-investigate-recommend-human-approve cycle in a median of 6.3 s. We contribute a reusable engineering pattern (the hot-node deadlock workaround), a portable HPC deployment pattern (anchor-node co-location), and an enterprise-readiness analysis covering false-positive economics, reversibility guarantees, audit compliance, and the human-approval boundary.",
-          "authors": [
-            "Uday Vallabhaneni",
-            "Cassie L. Cagwin",
-            "David J. Wild"
-          ],
-          "url": "http://arxiv.org/abs/2609.04159v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04159v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:49:12Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 27.840426517030423,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "6e14a57751fcb696",
-          "title": "Efficient Test-Time Adaptation through Human-AI Interaction",
-          "abstract": "AI agents are trained on population-scale data to encode broad capabilities spanning those of many practitioners. Yet the artifacts they produce rarely meet the personal bar professionals need to stake their reputation on. On realistic, open-ended tasks where success criteria are heterogeneous and insufficiently documented, individual expertise lives precisely in the elevation and departure from the average. In practice, iterative human-agent interaction surfaces criteria that users cannot fully specify up front, yet apply repeatedly across tasks. We argue this cross-session interaction data is a rich, underused signal for closing the gap to individual expertise. In this work, we propose test-time adaptation through human-agent interaction (TAHI), which integrates these signals into agent context and weights, and crystallizes each user's training and evaluation criteria via an evolving rubric module. We adapt agents to 30 individuals in two high-utility domains, writing and visual creation, on a total of 600 tasks. Our agents improve solo task success by 4.5-20.9% within only tens of tasks. Meanwhile, our evolving rubric module serves as a scalable annotation tool, creating evaluation rubrics that catch 16.0-22.3% more failures than those from LMs or humans alone. While agents are adapted towards individuals, we show these personalized agents also produce improvements in success of up to 8.8% that generalize across users.",
-          "authors": [
-            "Zora Zhiruo Wang",
-            "Apurva Gandhi",
-            "Rulin Shao",
-            "Aspen Chen",
-            "Jonas Mueller",
-            "Zhiqi Liang",
-            "Jett Chen",
-            "Michael Ryan",
-            "Qianou Ma",
-            "Luxi He",
-            "Zhoujun Cheng",
-            "Andre He",
-            "Seungone Kim",
-            "Jiayi Geng",
-            "Mingqian Zheng",
-            "Weiwei Sun",
-            "Zheyuan Zhang",
-            "Xinran Zhao",
-            "Yike Wang",
-            "Abe Hou",
-            "Liwei Jiang",
-            "Pang Wei Koh",
-            "Diyi Yang",
-            "Graham Neubig",
-            "Daniel Fried"
-          ],
-          "url": "http://arxiv.org/abs/2609.04141v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04141v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:33:18Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.83963782655423,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "a0fd337ec76460c1",
-          "title": "Hardware-Aware FP4 FlashAttention-4",
-          "abstract": "Blackwell's 4-bit floating-point (FP4) tensor cores do not automatically make attention faster because softmax conversion and on-chip dependencies dominate once its matrix products shrink. We address this with \\emph{Direct-P} for noncausal inference and a causal path that passes the forward quantization directly into backward. Direct-P maps scores directly to FP4 probabilities and reaches up to 2.13$\\times$ the bfloat16 (BF16) forward throughput on an NVIDIA GB200. The causal path reconstructs probabilities from saved quantized queries and keys and uses 8-bit floating-point (FP8) gradient operands, accelerating a complete single-GPU 8-billion-parameter update by up to 1.14$\\times$. Matched distributed training retains FP8 probabilities and values; every tested MXFP4 probability/value training trajectory diverges.",
-          "authors": [
-            "Robert Hu"
-          ],
-          "url": "http://arxiv.org/abs/2609.04105v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04105v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:12:35Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.83861021412037,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "0f4fcf06ef42c39d",
-          "title": "High-Throughput Computational Discovery of Inverted Resistive Switching in Two-Dimensional Materials",
-          "abstract": "Atomristors, non-volatile resistive switching devices based on two-dimensional (2D) monolayers, are promising building blocks for energy-efficient memory and neuromorphic computing. However, their design remains restricted to a few materials such as MoS2 and h-BN, limiting functional diversity and design flexibility. Here, a high-throughput computational framework combining density functional theory, machine-learning molecular dynamics, and quantum transport simulations screens about 2,900 exfoliable monolayers for vacancy-mediated resistive switching, identifying 17 thermally stable candidates in two mechanistically distinct classes. In Class 1 monolayers, such as GaS, Au adsorption at the native vacancy introduces conducting states, switching the insulating monolayer from a high- to a low-resistance state (HRS-to-LRS). Class 2 monolayers, comprising ionically bonded metal oxyhalides and nitrohalides such as BiOCl, exhibit previously unreported inverted switching. Vacancy-released electrons delocalize and push the Fermi level into the conduction band, placing the device natively in the LRS; Au adsorption re-localizes these carriers and returns the Fermi level to the gap, driving LRS-to-HRS switching. Quantum transport simulations confirm both mechanisms, while migration-barrier calculations identify the electrode-2D separation as a key parameter governing Au migration and the resistance window. These findings expand the atomristor landscape and establish complementary switching as a design paradigm for multifunctional memory and neuromorphic hardware.",
-          "authors": [
-            "Sanchali Mitra",
-            "Arnab Kabiraj",
-            "Benjamin W. J. Chen",
-            "Han Zhang",
-            "Haiyu Meng",
-            "Shi-Jun Liang",
-            "C. S. Lau",
-            "Lei Shen",
-            "Lain-Jong Li",
-            "Kah-Wee Ang",
-            "Yee Sin Ang"
-          ],
-          "url": "http://arxiv.org/abs/2609.03578v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.03578v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T09:27:20Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.815532337136244,
-          "reason": "Matches SNN / Neuromorphic."
-        },
-        {
-          "id": "6b7aa3c57f00dcb1",
-          "title": "Lngram v2: Latent N-Gram Memory with Interpretable Discrete Representations",
-          "abstract": "Transformers lack a native lookup mechanism, requiring repeated dense computation to recognize and reuse local static patterns. Lngram v1 introduces tokenizer-independent conditional memory through discrete latent n-gram addressing, but its memory capacity is coupled with the backbone width, limiting scalability due to high parameter and activation costs. We propose Lngram v2, which decouples the number of routes, memory dimension, and backbone width, and introduces a context-aware grouped-query attention readout to scale memory capacity independently. A zero-value Sink and counterfactual surrogate gradients further improve readout selectivity and routing trainability while preserving hard discrete addressing. Experiments across vision--language models (VLMs) of different scales show consistent improvements, including successful scaling to a 30B-parameter model. Compared with Lngram v1, Lngram v2 substantially reduces both total and activated memory parameters while maintaining or improving language modeling performance. Further analysis shows that its discrete IDs preserve substantial semantic structure of continuous hidden states, enabling semantic recovery from IDs alone and stable ID--semantic associations across datasets. These results establish Lngram v2 as an efficient and scalable latent conditional memory mechanism whose discrete addresses also provide a structured interface for analyzing internal model representations.",
-          "authors": [
-            "Yunao Zheng",
-            "Bin Wen",
-            "Xiaojie Wang"
-          ],
-          "url": "http://arxiv.org/abs/2609.03426v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.03426v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T06:33:23Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.80690386491402,
           "reason": "Matches SNN / Neuromorphic."
         }
       ]
