@@ -1,6 +1,118 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-11",
+      "papers": [
+        {
+          "id": "e3d50c59eb38f175",
+          "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+          "abstract": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for interpreting model activity. On a binary arrhythmia detection task using the MIT-BIH Arrhythmia Database, our model achieves an average area under the receiver-operator curve of 0.914, an improvement of +0.036 over a standard recurrent SNN, while requiring approximately $6\\times$ less energy. HG-RSNN performs comparably to non-spiking baselines while using $2$-$4\\times$ fewer parameters and $40$-$240\\times$ less estimated energy. We further show that HG-RSNN can be trained using a variant of eligibility propagation, a biologically plausible and memory-efficient approximation of backpropagation through time, with marginal loss in performance while requiring $13.5\\times$ less memory, indicating its potential for on-device learning.",
+          "authors": [
+            "Rahul Pemmaraju",
+            "Anshul Voleti",
+            "Aaron D Milstein"
+          ],
+          "url": "http://arxiv.org/abs/2612.17247v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17247v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T18:26:17Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 43.94999496527778,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "b60bc55b49ea4d10",
+          "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+          "abstract": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to misalign when that context is malicious, a risk for robustness and safety. Thinking collapse is thus practice-driven automatisation rather than a training fault.",
+          "authors": [
+            "Tommaso Green",
+            "Ava Batchkala",
+            "Henry Conklin",
+            "Seraphina Goldfarb-Tarrant"
+          ],
+          "url": "http://arxiv.org/abs/2612.17319v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17319v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T18:57:36Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.951548371362435,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "adc827c2920b311b",
+          "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+          "abstract": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating top-$k$ cosine similarities over spherical prototypes constructed from frozen DINOv3 features. Second, we introduce domain-specific low-rank adaptation of higher-order Chebyshev coefficients in a pretrained Kolmogorov--Arnold Network (ChebyKAN), with GPM-inspired null-space initialization to mitigate cross-domain interference. Third, a regularized shared classifier reduces parameter overhead while limiting forgetting through weight anchoring and cosine constraints. Experiments across six DIL benchmarks demonstrate strong routing and classification performance with limited forgetting. On DomainNet, kNN-DSC achieves $91.01\\%$ routing accuracy and $88.28\\%$ macro-F1, exceeding the strongest baselines by $6.72$ and $8.06$ percentage points, respectively. ScePA achieves oracle/routed average accuracies of $75.45/74.29\\%$, $91.30/91.56\\%$, and $99.54/99.54\\%$ on DomainNet, Office-Home, and PACS, respectively, with oracle accuracy gains of $6.34$, $2.70$, and $0.70$ points over the strongest reported baselines. These results demonstrate the effectiveness of combining explicit domain routing with interference-aware coefficient-space adaptation for rehearsal-free DIL.",
+          "authors": [
+            "Soham Lahiri",
+            "Bikash Santra"
+          ],
+          "url": "http://arxiv.org/abs/2612.17312v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17312v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T18:56:02Z",
+          "topics": [
+            "tta"
+          ],
+          "score": 27.951470660548942,
+          "reason": "Matches Test-Time Adaptation."
+        },
+        {
+          "id": "d1ca35fee5988932",
+          "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+          "abstract": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities. Here, we show that this history dependence can support full all-optical reservoir computing across an exceptionally wide temporal range. Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude in time, a far broader range than previously reported for physical reservoirs. We describe the reservoir dynamics with a phenomenological model of parallel linear filters followed by a static nonlinearity, and find high-order interactions beyond first- and second-order expansions. The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz and solves the NARMA2 task with an error below 7x10-2 between 1 - 1000 Hz. Using our model as a digital twin for reservoir evolution, we demonstrate input encoding optimization on benchmark data for spoken-digit recognition, achieving 83% accuracy. Our all-optical inexpensive hardware with exceptional memory bandwidth, together with a full digital model for rapid implementation on any data set, unlocks excited state reservoirs for neuromorphic edge computing.",
+          "authors": [
+            "Philipp Kollenz",
+            "Lissy Phung",
+            "Moritz Lang",
+            "Felix Deschler"
+          ],
+          "url": "http://arxiv.org/abs/2612.17082v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17082v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T16:52:23Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 27.945337227182538,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "567a627b139ca867",
+          "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+          "abstract": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute and persistent KV nearly in half without rewriting the three-stage backbone or adding parameters, exiting prefill midway while keeping all $R$ rounds during decoding. During prefill, only the final $w$ prompt tokens enter the remaining Core rounds, attending jointly to each layer's shared midpoint KV and a local window of width $w$, while Coda pairs with Prelude layers in reverse order and processes only the final prompt position without storing a KV cache. Across 144M-770M eight-round dense models, LoopExit lowers decode perplexity by 1.1%-1.4% over standard loops and retrofits pretrained checkpoints within 2%-10% extra tokens. Under matched budgets, it occupies a balanced, lossless operating point relative to same-backbone KV-sharing and heterogeneous looped encoder-decoder baselines. On from-scratch 51B KDA and 69B MLA looped MoEs, LoopExit improves four-benchmark averages by +2.78 and +1.33 points over non-loop baselines while closely matching standard loops. Further analyses confirm that midpoint exit holds across recurrence depths and requires only a fixed-width local window at long contexts, while end-to-end GPU benchmarks deliver 1.92x-1.98x 128K TTFT speedups with near-parity decode and higher fixed-memory throughput.",
+          "authors": [
+            "Jiayu Qin",
+            "Shipeng Bai",
+            "You Wu",
+            "Hong Liu",
+            "Xili Wang",
+            "Pingwei Sun",
+            "Jianchao Tan",
+            "Jiacheng Li",
+            "He Zhang",
+            "Yifan Lu",
+            "Jiaqi Zhang",
+            "Kefeng Zhang",
+            "Yuchen Xie",
+            "Xunliang Cai"
+          ],
+          "url": "http://arxiv.org/abs/2612.17080v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17080v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T16:51:39Z",
+          "topics": [
+            "early_exit"
+          ],
+          "score": 27.945300851521164,
+          "reason": "Matches Network Early Exit."
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "papers": [
         {
@@ -6806,134 +6918,6 @@
           ],
           "score": 27.717756264880954,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-06",
-      "papers": [
-        {
-          "id": "7226e2b166f02fc3",
-          "title": "SENTINEL-RL: Offloading Topological Reasoning from LLM Agents in the Security Operations Center",
-          "abstract": "Large language model (LLM) agents are increasingly proposed as autonomous SOC analysts, but two limitations make them unreliable at enterprise scale: a finite context window cannot hold a multi-thousand-host authentication graph, and free-form generation offers no guarantee that a recommended containment action is consistent with the topology it operates on. We present Sentinel-RL, an agentic-SOC architecture that decouples topological reasoning from semantic reasoning: a heterogeneous graph attention encoder summarizes the live authentication subgraph into a fixed-dimensional state, a Proximal Policy Optimization (PPO) policy maps this state to a constrained set of investigative actions, and an LLM agent loop is restricted to consuming the policy's recommendations and producing analyst-readable narratives gated by a critic. We instantiate the system on the LANL Comprehensive, Multi-Source Cyber-Security Events dataset and the Indiana University Quartz HPC cluster, reporting four results: (i) a two-phase CREATE ingestion pattern loads a 24M-edge authentication subgraph into Neo4j in 14.2 minutes on a single 32-core node, roughly 24x faster than the canonical MERGE-based pipeline; (ii) a sliding-window alert engine reliably trips a 25-event/10-second threshold in <=2.5 s across 50 trials; (iii) PPO training over 200 iterations converges to a mean episodic return of 8.74+/-0.31, with held-out precision of 0.91 and recall of 0.87 on labeled red-team events; and (iv) the integrated containment loop completes a full detect-investigate-recommend-human-approve cycle in a median of 6.3 s. We contribute a reusable engineering pattern (the hot-node deadlock workaround), a portable HPC deployment pattern (anchor-node co-location), and an enterprise-readiness analysis covering false-positive economics, reversibility guarantees, audit compliance, and the human-approval boundary.",
-          "authors": [
-            "Uday Vallabhaneni",
-            "Cassie L. Cagwin",
-            "David J. Wild"
-          ],
-          "url": "http://arxiv.org/abs/2609.04159v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04159v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:49:12Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 27.76932529100529,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "6e14a57751fcb696",
-          "title": "Efficient Test-Time Adaptation through Human-AI Interaction",
-          "abstract": "AI agents are trained on population-scale data to encode broad capabilities spanning those of many practitioners. Yet the artifacts they produce rarely meet the personal bar professionals need to stake their reputation on. On realistic, open-ended tasks where success criteria are heterogeneous and insufficiently documented, individual expertise lives precisely in the elevation and departure from the average. In practice, iterative human-agent interaction surfaces criteria that users cannot fully specify up front, yet apply repeatedly across tasks. We argue this cross-session interaction data is a rich, underused signal for closing the gap to individual expertise. In this work, we propose test-time adaptation through human-agent interaction (TAHI), which integrates these signals into agent context and weights, and crystallizes each user's training and evaluation criteria via an evolving rubric module. We adapt agents to 30 individuals in two high-utility domains, writing and visual creation, on a total of 600 tasks. Our agents improve solo task success by 4.5-20.9% within only tens of tasks. Meanwhile, our evolving rubric module serves as a scalable annotation tool, creating evaluation rubrics that catch 16.0-22.3% more failures than those from LMs or humans alone. While agents are adapted towards individuals, we show these personalized agents also produce improvements in success of up to 8.8% that generalize across users.",
-          "authors": [
-            "Zora Zhiruo Wang",
-            "Apurva Gandhi",
-            "Rulin Shao",
-            "Aspen Chen",
-            "Jonas Mueller",
-            "Zhiqi Liang",
-            "Jett Chen",
-            "Michael Ryan",
-            "Qianou Ma",
-            "Luxi He",
-            "Zhoujun Cheng",
-            "Andre He",
-            "Seungone Kim",
-            "Jiayi Geng",
-            "Mingqian Zheng",
-            "Weiwei Sun",
-            "Zheyuan Zhang",
-            "Xinran Zhao",
-            "Yike Wang",
-            "Abe Hou",
-            "Liwei Jiang",
-            "Pang Wei Koh",
-            "Diyi Yang",
-            "Graham Neubig",
-            "Daniel Fried"
-          ],
-          "url": "http://arxiv.org/abs/2609.04141v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04141v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:33:18Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.7685366005291,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "a0fd337ec76460c1",
-          "title": "Hardware-Aware FP4 FlashAttention-4",
-          "abstract": "Blackwell's 4-bit floating-point (FP4) tensor cores do not automatically make attention faster because softmax conversion and on-chip dependencies dominate once its matrix products shrink. We address this with \\emph{Direct-P} for noncausal inference and a causal path that passes the forward quantization directly into backward. Direct-P maps scores directly to FP4 probabilities and reaches up to 2.13$\\times$ the bfloat16 (BF16) forward throughput on an NVIDIA GB200. The causal path reconstructs probabilities from saved quantized queries and keys and uses 8-bit floating-point (FP8) gradient operands, accelerating a complete single-GPU 8-billion-parameter update by up to 1.14$\\times$. Matched distributed training retains FP8 probabilities and values; every tested MXFP4 probability/value training trajectory diverges.",
-          "authors": [
-            "Robert Hu"
-          ],
-          "url": "http://arxiv.org/abs/2609.04105v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04105v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T17:12:35Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.767508988095237,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "0f4fcf06ef42c39d",
-          "title": "High-Throughput Computational Discovery of Inverted Resistive Switching in Two-Dimensional Materials",
-          "abstract": "Atomristors, non-volatile resistive switching devices based on two-dimensional (2D) monolayers, are promising building blocks for energy-efficient memory and neuromorphic computing. However, their design remains restricted to a few materials such as MoS2 and h-BN, limiting functional diversity and design flexibility. Here, a high-throughput computational framework combining density functional theory, machine-learning molecular dynamics, and quantum transport simulations screens about 2,900 exfoliable monolayers for vacancy-mediated resistive switching, identifying 17 thermally stable candidates in two mechanistically distinct classes. In Class 1 monolayers, such as GaS, Au adsorption at the native vacancy introduces conducting states, switching the insulating monolayer from a high- to a low-resistance state (HRS-to-LRS). Class 2 monolayers, comprising ionically bonded metal oxyhalides and nitrohalides such as BiOCl, exhibit previously unreported inverted switching. Vacancy-released electrons delocalize and push the Fermi level into the conduction band, placing the device natively in the LRS; Au adsorption re-localizes these carriers and returns the Fermi level to the gap, driving LRS-to-HRS switching. Quantum transport simulations confirm both mechanisms, while migration-barrier calculations identify the electrode-2D separation as a key parameter governing Au migration and the resistance window. These findings expand the atomristor landscape and establish complementary switching as a design paradigm for multifunctional memory and neuromorphic hardware.",
-          "authors": [
-            "Sanchali Mitra",
-            "Arnab Kabiraj",
-            "Benjamin W. J. Chen",
-            "Han Zhang",
-            "Haiyu Meng",
-            "Shi-Jun Liang",
-            "C. S. Lau",
-            "Lei Shen",
-            "Lain-Jong Li",
-            "Kah-Wee Ang",
-            "Yee Sin Ang"
-          ],
-          "url": "http://arxiv.org/abs/2609.03578v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.03578v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T09:27:20Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.744431111111112,
-          "reason": "Matches SNN / Neuromorphic."
-        },
-        {
-          "id": "6b7aa3c57f00dcb1",
-          "title": "Lngram v2: Latent N-Gram Memory with Interpretable Discrete Representations",
-          "abstract": "Transformers lack a native lookup mechanism, requiring repeated dense computation to recognize and reuse local static patterns. Lngram v1 introduces tokenizer-independent conditional memory through discrete latent n-gram addressing, but its memory capacity is coupled with the backbone width, limiting scalability due to high parameter and activation costs. We propose Lngram v2, which decouples the number of routes, memory dimension, and backbone width, and introduces a context-aware grouped-query attention readout to scale memory capacity independently. A zero-value Sink and counterfactual surrogate gradients further improve readout selectivity and routing trainability while preserving hard discrete addressing. Experiments across vision--language models (VLMs) of different scales show consistent improvements, including successful scaling to a 30B-parameter model. Compared with Lngram v1, Lngram v2 substantially reduces both total and activated memory parameters while maintaining or improving language modeling performance. Further analysis shows that its discrete IDs preserve substantial semantic structure of continuous hidden states, enabling semantic recovery from IDs alone and stable ID--semantic associations across datasets. These results establish Lngram v2 as an efficient and scalable latent conditional memory mechanism whose discrete addresses also provide a structured interface for analyzing internal model representations.",
-          "authors": [
-            "Yunao Zheng",
-            "Bin Wen",
-            "Xiaojie Wang"
-          ],
-          "url": "http://arxiv.org/abs/2609.03426v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.03426v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-03T06:33:23Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.735802638888888,
-          "reason": "Matches SNN / Neuromorphic."
         }
       ]
     }
