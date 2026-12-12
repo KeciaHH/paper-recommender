@@ -1,6 +1,118 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-12",
+      "papers": [
+        {
+          "id": "e3d50c59eb38f175",
+          "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+          "abstract": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for interpreting model activity. On a binary arrhythmia detection task using the MIT-BIH Arrhythmia Database, our model achieves an average area under the receiver-operator curve of 0.914, an improvement of +0.036 over a standard recurrent SNN, while requiring approximately $6\\times$ less energy. HG-RSNN performs comparably to non-spiking baselines while using $2$-$4\\times$ fewer parameters and $40$-$240\\times$ less estimated energy. We further show that HG-RSNN can be trained using a variant of eligibility propagation, a biologically plausible and memory-efficient approximation of backpropagation through time, with marginal loss in performance while requiring $13.5\\times$ less memory, indicating its potential for on-device learning.",
+          "authors": [
+            "Rahul Pemmaraju",
+            "Anshul Voleti",
+            "Aaron D Milstein"
+          ],
+          "url": "http://arxiv.org/abs/2612.17247v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17247v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T18:26:17Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 43.87758239914021,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "b60bc55b49ea4d10",
+          "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+          "abstract": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to misalign when that context is malicious, a risk for robustness and safety. Thinking collapse is thus practice-driven automatisation rather than a training fault.",
+          "authors": [
+            "Tommaso Green",
+            "Ava Batchkala",
+            "Henry Conklin",
+            "Seraphina Goldfarb-Tarrant"
+          ],
+          "url": "http://arxiv.org/abs/2612.17319v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17319v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T18:57:36Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.879135805224866,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "adc827c2920b311b",
+          "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+          "abstract": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating top-$k$ cosine similarities over spherical prototypes constructed from frozen DINOv3 features. Second, we introduce domain-specific low-rank adaptation of higher-order Chebyshev coefficients in a pretrained Kolmogorov--Arnold Network (ChebyKAN), with GPM-inspired null-space initialization to mitigate cross-domain interference. Third, a regularized shared classifier reduces parameter overhead while limiting forgetting through weight anchoring and cosine constraints. Experiments across six DIL benchmarks demonstrate strong routing and classification performance with limited forgetting. On DomainNet, kNN-DSC achieves $91.01\\%$ routing accuracy and $88.28\\%$ macro-F1, exceeding the strongest baselines by $6.72$ and $8.06$ percentage points, respectively. ScePA achieves oracle/routed average accuracies of $75.45/74.29\\%$, $91.30/91.56\\%$, and $99.54/99.54\\%$ on DomainNet, Office-Home, and PACS, respectively, with oracle accuracy gains of $6.34$, $2.70$, and $0.70$ points over the strongest reported baselines. These results demonstrate the effectiveness of combining explicit domain routing with interference-aware coefficient-space adaptation for rehearsal-free DIL.",
+          "authors": [
+            "Soham Lahiri",
+            "Bikash Santra"
+          ],
+          "url": "http://arxiv.org/abs/2612.17312v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17312v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T18:56:02Z",
+          "topics": [
+            "tta"
+          ],
+          "score": 27.879058093584657,
+          "reason": "Matches Test-Time Adaptation."
+        },
+        {
+          "id": "d1ca35fee5988932",
+          "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+          "abstract": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities. Here, we show that this history dependence can support full all-optical reservoir computing across an exceptionally wide temporal range. Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude in time, a far broader range than previously reported for physical reservoirs. We describe the reservoir dynamics with a phenomenological model of parallel linear filters followed by a static nonlinearity, and find high-order interactions beyond first- and second-order expansions. The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz and solves the NARMA2 task with an error below 7x10-2 between 1 - 1000 Hz. Using our model as a digital twin for reservoir evolution, we demonstrate input encoding optimization on benchmark data for spoken-digit recognition, achieving 83% accuracy. Our all-optical inexpensive hardware with exceptional memory bandwidth, together with a full digital model for rapid implementation on any data set, unlocks excited state reservoirs for neuromorphic edge computing.",
+          "authors": [
+            "Philipp Kollenz",
+            "Lissy Phung",
+            "Moritz Lang",
+            "Felix Deschler"
+          ],
+          "url": "http://arxiv.org/abs/2612.17082v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17082v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T16:52:23Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 27.872924661044973,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "567a627b139ca867",
+          "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+          "abstract": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute and persistent KV nearly in half without rewriting the three-stage backbone or adding parameters, exiting prefill midway while keeping all $R$ rounds during decoding. During prefill, only the final $w$ prompt tokens enter the remaining Core rounds, attending jointly to each layer's shared midpoint KV and a local window of width $w$, while Coda pairs with Prelude layers in reverse order and processes only the final prompt position without storing a KV cache. Across 144M-770M eight-round dense models, LoopExit lowers decode perplexity by 1.1%-1.4% over standard loops and retrofits pretrained checkpoints within 2%-10% extra tokens. Under matched budgets, it occupies a balanced, lossless operating point relative to same-backbone KV-sharing and heterogeneous looped encoder-decoder baselines. On from-scratch 51B KDA and 69B MLA looped MoEs, LoopExit improves four-benchmark averages by +2.78 and +1.33 points over non-loop baselines while closely matching standard loops. Further analyses confirm that midpoint exit holds across recurrence depths and requires only a fixed-width local window at long contexts, while end-to-end GPU benchmarks deliver 1.92x-1.98x 128K TTFT speedups with near-parity decode and higher fixed-memory throughput.",
+          "authors": [
+            "Jiayu Qin",
+            "Shipeng Bai",
+            "You Wu",
+            "Hong Liu",
+            "Xili Wang",
+            "Pingwei Sun",
+            "Jianchao Tan",
+            "Jiacheng Li",
+            "He Zhang",
+            "Yifan Lu",
+            "Jiaqi Zhang",
+            "Kefeng Zhang",
+            "Yuchen Xie",
+            "Xunliang Cai"
+          ],
+          "url": "http://arxiv.org/abs/2612.17080v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17080v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T16:51:39Z",
+          "topics": [
+            "early_exit"
+          ],
+          "score": 27.8728882853836,
+          "reason": "Matches Network Early Exit."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "papers": [
         {
@@ -6856,67 +6968,6 @@
             "neurosim"
           ],
           "score": 27.64663700727513,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-07",
-      "papers": [
-        {
-          "id": "7c116d097bf31f48",
-          "title": "Fast Gauss Sums via Flash Attention",
-          "abstract": "Gaussian kernel sums are the computational core of maximum mean discrepancies (MMDs), kernel gradient flows, Stein variational gradient descent (SVGD), and many other kernel methods. At the same time, softmax attention has received an extraordinary amount of hardware-aware code engineering, culminating in flash attention. We show that Gauss kernel sums with arbitrary, signed weights can be evaluated via flash attention: two small input augmentations turn the normalized softmax reduction into the unnormalized Gauss sum, without writing a single line of custom GPU code. For feature dimension D>8 in fp16, this approach beats compiled PyTorch code as well as PyKeOps kernels (often significantly) in speed, memory-overhead and accuracy. Indeed, its memory scaling remains linear.",
-          "authors": [
-            "Nicolaj Rux",
-            "Sebastian Neumayer"
-          ],
-          "url": "http://arxiv.org/abs/2609.04910v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04910v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-04T09:11:45Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.742118864087303,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "74a498d3a0f84323",
-          "title": "Sustainable Edge Vision via Empirically Calibrated DVFS: Eliminating Thermal Throttling on Passively Cooled Hardware",
-          "abstract": "Passive cooling eliminates the energy overhead and mechanical failure modes of fans, making it attractive for edge deployment, yet sustained Deep Neural Network (DNN) inference on passively cooled edge Systems-on-Chip (SoCs) is bottlenecked by thermal throttling. To address this, we propose an empirically calibrated, state-aware Dynamic Voltage and Frequency Scaling (DVFS) scheduler. Unlike heuristic-driven controllers, our methodology utilizes time-domain guards and absolute temperature bounds, with derivative triggers acting as safeguards against sharp thermal spikes. Evaluated on a passively cooled Raspberry Pi 5 running YOLOv8n, our scheduler eliminates all observed thermal throttling events during sustained 30-minute workloads. It outperforms a temperature-only reactive baseline by achieving a 6.8% higher frame rate (Cohen's d = 8.73) while consuming 1.9% less energy per frame. Furthermore, our optimized passive scheduling surpasses an actively cooled reference system in energy efficiency (Joules/frame), though active cooling remains superior for raw throughput. Through isolated ablations, we show that the dwell guard is necessary for run-to-run reproducibility. Finally, exploratory boundary probes indicate that the passive operating envelope closes at ambient temperatures ($\\ge 27^\\circ$C) where nonlinear leakage defeats DVFS-based control. These results indicate that, within the mapped envelope, correct scheduling can make mechanical cooling unnecessary for sustained edge inference on this platform.",
-          "authors": [
-            "Aayush Marasini",
-            "Zhaoxian Zhou"
-          ],
-          "url": "http://arxiv.org/abs/2609.04705v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04705v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-04T04:24:05Z",
-          "topics": [
-            "dvfs"
-          ],
-          "score": 27.72784968419312,
-          "reason": "Matches DVFS / Energy."
-        },
-        {
-          "id": "a5413be5d6b35753",
-          "title": "Demonstration of room-temperature, magnetic-field-free, and ultralow-power spin-orbit torque logic device based on composition-uniform van der Waals magnet Fe3GaTe2",
-          "abstract": "Van der Waals magnets have received blooming interest in material science and spintronics for the advantages of low magnetization, flexible stacking, strong tunability, and dangling-bond-free interfaces. However, there has been no report of room-temperature magnetic-field-free spin logic device based on a van der Waals magnet. Here, we demonstrate a room-temperature, field-free, low-power, scalable spin-orbit torque in-memory computing logic device utilizing a van der Waals magnet Fe3GaTe2 bit with strong perpendicular magnetic anisotropy and a Pt channel with strong spin Hall effect, high electrical conductivity, and electric asymmetries. Current pulse width-dependent switching measurement reveals a low intrinsic critical magnetic-field-free switching current of 1.8e7 A cm-2, a high thermal stability factor of 50, and the potential of an ultralow write power of 1.5 fJ per bit at 1 ns pulse width for a typical industrial-level device dimensions (40 times lower than the industrially optimized W/FeCoB device). These results suggest a great potential of van der Waals magnets in dense, ultralow-power, scalable in-memory computing technologies.",
-          "authors": [
-            "Zhengxiao Li",
-            "Qianbiao Liu",
-            "Wenliang Zhu",
-            "Lijun Zhu"
-          ],
-          "url": "http://arxiv.org/abs/2609.04600v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.04600v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-04T01:00:36Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.717756264880954,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
