@@ -1,6 +1,92 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-14",
+      "papers": [
+        {
+          "id": "e3d50c59eb38f175",
+          "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+          "abstract": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information to flow selectively between layers, enabling the extraction of multi-timescale features. Visualization of gate activity across time highlights important regions of ECG waveforms, providing a method for interpreting model activity. On a binary arrhythmia detection task using the MIT-BIH Arrhythmia Database, our model achieves an average area under the receiver-operator curve of 0.914, an improvement of +0.036 over a standard recurrent SNN, while requiring approximately $6\\times$ less energy. HG-RSNN performs comparably to non-spiking baselines while using $2$-$4\\times$ fewer parameters and $40$-$240\\times$ less estimated energy. We further show that HG-RSNN can be trained using a variant of eligibility propagation, a biologically plausible and memory-efficient approximation of backpropagation through time, with marginal loss in performance while requiring $13.5\\times$ less memory, indicating its potential for on-device learning.",
+          "authors": [
+            "Rahul Pemmaraju",
+            "Anshul Voleti",
+            "Aaron D Milstein"
+          ],
+          "url": "http://arxiv.org/abs/2612.17247v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17247v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T18:26:17Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 43.74017091931217,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "417137240ea90587",
+          "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+          "abstract": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-generated trajectories rather than computing loss on fixed ground-truth sequences. To adapt membership inference to the RL regime, we examine how RL training leaves traces in generated outputs rather than loss values. We find that RL prompt exposure can leave complementary signals in the model's generated outputs, such as higher confidence in sampled continuations, more consistent solution paths and final answers, more saturated verifier outcomes, and reduced variance across independent rollouts. However, because the magnitude of these signatures varies substantially across model and tasks, no single signal reliably distinguishes seen prompts from unseen ones. In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature. Across eleven unsupervised aggregation rules, combining the four axes consistently improves macro-average performance over individual signatures. Evaluated on the task of prompt membership inference across diverse model-dataset pairs, our strongest aggregation reaches a mean ROC-AUC of 0.764, compared to 0.673 for the strongest individual baseline.",
+          "authors": [
+            "Ilia Mahrooghi",
+            "Emmanuel Abbe",
+            "Antoine Bosselut"
+          ],
+          "url": "http://arxiv.org/abs/2612.18954v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.18954v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-11T18:20:30Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.81131261904762,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "d69d323f7e1c896e",
+          "title": "Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems",
+          "abstract": "Heterogeneous multi-accelerator systems are a promising hardware platform for the concurrent execution of DNNs. They improve system utilization through accelerator-level parallelism and offer flexibility to address diverse network and layer characteristics with specialized logic. This work focuses on a specific form of hardware heterogeneity: the precision of the multiply-accumulate units in each sub-accelerator. Combined with mixed-precision quantization of the DNNs, such mixed-precision accelerators (MPAs) have the potential for a substantial increase in energy efficiency, enabled by fine-grained navigation of the accuracy--energy--latency design space. Although prior work has targeted multi-DNN inference on heterogeneous platforms, mixed-precision quantization remains an overlooked optimization dimension. To this end, we present the first mixed-precision quantization and scheduling framework for multi-DNN workloads on MPAs that holistically considers layer properties and hardware capabilities, as well as the impact of scheduling decisions on the achievable accuracy of each DNN. We evaluate our framework using established simulators and achieve an average (maximum) reduction of the energy-delay product of 26\\% (52\\%) compared to four state-of-the-art baselines across 25 workloads, two MPA designs, and two accuracy thresholds.",
+          "authors": [
+            "Benedikt Dietrich",
+            "Patrick Schmidt",
+            "Konstantinos Balaskas",
+            "Georgios Zervakis",
+            "Jürgen Becker",
+            "Jörg Henkel",
+            "Heba Khdr"
+          ],
+          "url": "http://arxiv.org/abs/2612.18162v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.18162v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-11T08:43:20Z",
+          "topics": [
+            "dvfs"
+          ],
+          "score": 27.78268332010582,
+          "reason": "Matches DVFS / Energy."
+        },
+        {
+          "id": "d1ca35fee5988932",
+          "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+          "abstract": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities. Here, we show that this history dependence can support full all-optical reservoir computing across an exceptionally wide temporal range. Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude in time, a far broader range than previously reported for physical reservoirs. We describe the reservoir dynamics with a phenomenological model of parallel linear filters followed by a static nonlinearity, and find high-order interactions beyond first- and second-order expansions. The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz and solves the NARMA2 task with an error below 7x10-2 between 1 - 1000 Hz. Using our model as a digital twin for reservoir evolution, we demonstrate input encoding optimization on benchmark data for spoken-digit recognition, achieving 83% accuracy. Our all-optical inexpensive hardware with exceptional memory bandwidth, together with a full digital model for rapid implementation on any data set, unlocks excited state reservoirs for neuromorphic edge computing.",
+          "authors": [
+            "Philipp Kollenz",
+            "Lissy Phung",
+            "Moritz Lang",
+            "Felix Deschler"
+          ],
+          "url": "http://arxiv.org/abs/2612.17082v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.17082v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-10T16:52:23Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 27.73551318121693,
+          "reason": "Matches SNN / Neuromorphic."
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "papers": [
         {
@@ -6911,115 +6997,6 @@
           ],
           "score": 27.910107595899472,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-09",
-      "papers": [
-        {
-          "id": "c791b684c389d4c2",
-          "title": "FlexSpIM: An Event-Based Digital Compute-In-Memory Accelerator with Flexible Operand Resolution and Layer-Wise Hybrid Stationarity",
-          "abstract": "Compute-in-memory (CIM) accelerators for spiking neural networks (SNNs) offer a promising solution for achieving $μ$s-level inference latency and ultra-low energy in edge vision applications. However, their limited flexibility at both circuit and system levels restricts their deployment across diverse workloads. This work introduces FlexSpIM, a digital CIM architecture supporting arbitrary operand resolution and shape within a unified storage for weights and neuron states (i.e., membrane potentials). These circuit-level capabilities enable a layer-level hybrid weight- and output-stationary dataflow, maximizing operand reuse and reducing costly on- and off-chip data movement during SNN execution. Measurement results from a fabricated FlexSpIM prototype in 40-nm CMOS demonstrate competitive 1-bit-normalized energy efficiency and higher throughput compared with prior fixed-precision digital CIM-based SNN accelerators, while providing bitwise resolution reconfiguration. Evaluated on the IBM DVS gesture dataset, FlexSpIM achieves 95.8% accuracy while enabling up to 45% energy and 52% latency reductions in large-scale systems compared with fixed stationarity approaches.",
-          "authors": [
-            "Nicolas Chauvaux",
-            "Adrian Kneip",
-            "Charlotte Frenkel"
-          ],
-          "url": "http://arxiv.org/abs/2609.08446v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.08446v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-08T08:50:31Z",
-          "topics": [
-            "snn",
-            "neurosim"
-          ],
-          "score": 53.88453189318783,
-          "reason": "Matches SNN / Neuromorphic, NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "5d3df9496edfdac0",
-          "title": "Entropy-Regularized Rank-Masked Policy Optimization for Test-Time Reinforcement Learning in Code Generation",
-          "abstract": "Existing methods for test-time reinforcement learning (TTRL) derive rewards from answer-level self-voting on unlabeled test-time tasks with canonical answers, but this breaks down for code generation because programs cannot be compared by surface form and therefore do not directly provide a usable training signal. To make TTRL applicable to code generation, we propose probe-driven TTRL, which constructs output-free probe inputs from the problem statement, executes candidate programs on these probes, and defines a Probe Consensus Reward (PCR) from the resulting behavioral agreement. PCR provides a behavioral training signal for open-vocabulary programs, but it is not a fully reliable verifier and remains susceptible to reward hacking through spurious consensus. We therefore introduce Entropy-Regularized Rank-Masked Policy Optimization (ERPO), which converts low PCR into conservative negative updates through rank masking and controls policy drift with an entropy ceiling. On coding benchmarks, ERPO substantially improves pass@1 and pass@k in both in-domain adaptation and zero-shot transfer.",
-          "authors": [
-            "Jiacheng Xu",
-            "Feng Chen",
-            "Xiuneng Xu",
-            "Bo An"
-          ],
-          "url": "http://arxiv.org/abs/2609.09135v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.09135v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-08T17:54:13Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 35.9115011400463,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "9aae7af9d4e1d17f",
-          "title": "OTTER - Two Transistor - One RRAM Architecture for Reliable In-Memory-Computing in 28 nm CMOS Technology",
-          "abstract": "This work presents OTTER, a 28 nm CMOS platform co-integrated with TaOx-based valence-change mechanism (VCM) RRAM, demonstrating a two-transistor-one-memristive-device (2T1R) architecture for reliable in-memory computing. The 2T1R cell combines a low-drive-current (LD) transistor and a high-drive-current (HD) transistor in parallel, providing dedicated bias paths for SET programming and RESET operation, respectively. Through systematic experimental and simulated comparison of various transistor-pairing configurations using the physical compact model JART VCM Rth, design guidelines for transistor sizing are derived, establishing the minimum RESET transistor W/L required for complete RESET as a function of the SET current compliance. The 2T1R cell is further characterized under pulse-based programming, demonstrating multilevel analog conductance tuning with narrow, well separated conductance states across six programmable levels. An analog content-addressable memory (aCAM) design based on the same 2T1R cell is additionally analyzed at the circuit level, evaluating trade-offs between top- and bottom-connected RRAM comparator configurations. A hardware implementation of compute-in-memory (CIM) multiply-and-accumulate (MAC) operations is further demonstrated on a 15 x 15 2T1R crossbar array.",
-          "authors": [
-            "Yang Chen",
-            "Daniele Storelli",
-            "Xinyi Zhao",
-            "Ankit Bende",
-            "Paul-Philipp Manea",
-            "Oliver Artner",
-            "Arun Ashok",
-            "Kay Winterberg",
-            "Godwin Paul",
-            "Siyuan Jia",
-            "Christian Roth",
-            "Sabitha Kusuma",
-            "Michael Schiek",
-            "Vikas Rana",
-            "Dirk Wouters",
-            "Stephan Menzel",
-            "Andre Zambanini",
-            "Christian Grewing",
-            "Stefan Wiefels",
-            "Susanne Hoffmann-Eifert",
-            "John Paul Strachan",
-            "Stefan van Waasen",
-            "Regina Dittmann"
-          ],
-          "url": "http://arxiv.org/abs/2609.08898v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.08898v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-08T15:37:22Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 35.90471294477513,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "5af46cbdd017a35e",
-          "title": "A Gradient-based yet Spike-Timing-Dependent Solution to the Feedback Learning Problem in Neural Microcircuits",
-          "abstract": "The brain uses discrete spikes for dynamic computation, yet, how neural microcircuits (NMCs) solve temporal credit assignment using local spike timing remains a fundamental open question. Dominant spiking neural network (SNN) approaches circumvent this by approximating backpropagation through surrogate gradients, decoupling learning from biological spike timing. Here, we reformulate temporal credit assignment as a state separation problem: extracting task-required components induced by historical perturbations directly from the current neural state. This enables an online feedback learning framework for NMCs through a gradient tunneling (GT) algorithm and the lead-lag expansion technique that derives credit assignment from local synaptic spike timing, while remaining compatible with ANN-SNN hybrid architectures. Experimentally, GT-trained NMCs excel at long-timescale evidence integration and noise-robust memory retention, and perform comparably to leading SNN online learning methods on real-world benchmarks with far fewer parameters. The proposed framework addresses the two-decade-old NMC feedback learning problem and suggests a computationally plausible explanation for the brain's learning mechanisms.",
-          "authors": [
-            "Xiangnan Zhang",
-            "Jingxin Liu",
-            "Ranqi Lu",
-            "Jingyu Liu",
-            "Qunxi Dong",
-            "Fuze Tian",
-            "Lixian Zhu",
-            "Bin Hu",
-            "Björn W. Schuller"
-          ],
-          "url": "http://arxiv.org/abs/2609.08070v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.08070v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-08T00:27:18Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 35.859570749007936,
-          "reason": "Matches SNN / Neuromorphic."
         }
       ]
     }
