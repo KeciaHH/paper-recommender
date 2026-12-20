@@ -1,6 +1,29 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-20",
+      "papers": [
+        {
+          "id": "d823404850199162",
+          "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+          "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.",
+          "authors": [
+            "Connor Dunlop",
+            "Pinar Yanardag"
+          ],
+          "url": "http://arxiv.org/abs/2612.29448v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.29448v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-17T18:59:58Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.841544446097885,
+          "reason": "Matches Reinforcement Learning."
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "papers": [
         {
@@ -6898,100 +6921,6 @@
           ],
           "score": 27.911155237268517,
           "reason": "Matches Reinforcement Learning."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-16",
-      "papers": [
-        {
-          "id": "4c78812701733a2a",
-          "title": "Converter-Grid Interaction Stability Guaranteed Safe Deep Reinforcement Learning for Energy Storage Systems in Grid Frequency Support",
-          "abstract": "The growing integration of converter interfaced renewable energy resources (RESs) intensifies stability challenges. Energy storage system (ESS) can provide fast and flexible frequency support to mitigate frequency deviations. However, the interface converter of ESS may encounter converter-grid interaction stability issues. This paper proposes a converter-grid interaction stability guaranteed safe DRL (CIS-DRL) method for ESS integrated power systems to achieve frequency regulation. We first obtain a double DNN-based stability region to identify the guaranteed converter-grid interaction stability. Next, a novel converter-grid interaction stability Safe-TD3 (CIS-STD3) algorithm is designed that integrates a stability feasibility projection layer to map unsafe actions into stable action set before execution, enforcing converter-grid interaction stability as a hard constraint throughout learning process. The proposed approach enables ESS for grid frequency support with 100% converter-grid interaction stability without violations. Experimental results show that the proposed CIS-DRL method achieves improved frequency regulation performance while preventing unstable operating points, demonstrating its practical applicability for real time ESS frequency support.",
-          "authors": [
-            "Fei Liu",
-            "Mengfan Zhang",
-            "Zhipeng Li",
-            "Frede Blaabjerg",
-            "Qianwen Xu"
-          ],
-          "url": "http://arxiv.org/abs/2609.16817v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.16817v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-15T08:22:05Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 35.88218285548942,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "d7b33ea10d1d9e37",
-          "title": "Scaled Hippocampus-inspired Neural Networks on Neuromorphic Memristive Hardware",
-          "abstract": "The hippocampus, a key brain region for learning and memory, exhibits rich structural diversity, sparse communication, and robust dynamics with incredible energy efficiency. It offers promising insights for novel computing capabilities, particularly when co-designed with emerging hardware technologies. In this work, we draw inspiration from the rodent CA3 hippocampal subregion to develop the first spiking neural network with neuronal diversity and biologically-realistic resting state dynamics demonstrated on memristor hardware. We propose a network downscaling methodology utilizing a 4-prong objective function and demonstrate a small-scale CA3-inspired network with 179 Izhikevich-modeled neurons, 3 neuronal types and 17,996 synapses with similar resting-state dynamics as the orders-of-magnitude larger full-scale network. The small-scale network is mapped to an FPGA/memristor platform using a greedy algorithm and 18,316 memristors. Benefiting from memristor noise, the hardware implementation shows continuous periodic behavior, outperforming simulated hardware. This work showcases the potential of biologically-realistic algorithms on emerging hardware for neuromorphic computing.",
-          "authors": [
-            "Joseph A. Kilgore",
-            "Jeffrey D. Kopsick",
-            "Zahin Ahmed",
-            "Giorgio A. Ascoli",
-            "Gina C. Adam"
-          ],
-          "url": "http://arxiv.org/abs/2609.16429v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.16429v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-14T23:14:39Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 35.85502842427249,
-          "reason": "Matches SNN / Neuromorphic."
-        },
-        {
-          "id": "b2e5c60218d01ade",
-          "title": "FlexEE: Self-Speculative and KV-Compatible Early Exiting for Offloading-Aware LLM Inference",
-          "abstract": "Large language model (LLM) inference is often constrained by both computation and memory, especially in offloading-based deployments where model weights are transferred across memory hierarchies during autoregressive decoding. In this setting, reducing the number of executed layers can lower per-token latency while also avoiding costly weight movement. Motivated by this observation, we present FlexEE, an early exiting framework for resource-constrained and offloading-based LLM inference. FlexEE makes early exiting practical for LLM decoding through layer-wise exit supervision for reliable intermediate-layer prediction, self-speculative decoding over a Top-K local vocabulary for low-cost exit decisions, and dynamic hidden state management for KV-cache-correct and memory-aware execution. Across generative and downstream tasks, FlexEE enables efficient early exit with minimal accuracy degradation, delivering up to 1.27$\\times$/3.16$\\times$ and 1.25$\\times$/2.83$\\times$ end-to-end speedups on Llama2-7B and Llama3-8B under 0\\%/50\\% weight offloading, respectively.",
-          "authors": [
-            "Qihu Xie",
-            "Ziwei Li",
-            "Yi Kang"
-          ],
-          "url": "http://arxiv.org/abs/2609.17008v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.17008v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-15T11:20:23Z",
-          "topics": [
-            "early_exit"
-          ],
-          "score": 27.891027101521164,
-          "reason": "Matches Network Early Exit."
-        },
-        {
-          "id": "cd7c07cf2cc5242a",
-          "title": "Quantum Compiler Design for Fault-Tolerant Quantum Computing",
-          "abstract": "Scalable quantum computation is expected to rely on fault-tolerant quantum computation (FTQC), in which quantum error correction (QEC) suppresses physical errors sufficiently to support reliable logical operations. This requires quantum compilation to move beyond general-purpose circuit optimization toward encoding-aware and protocol-structured compilation across the full stack of fault-tolerant quantum computers. Beyond circuit synthesis and hardware mapping, an FTQC compiler must lower algorithm-level operations into the logical gate set supported by the chosen code, coordinate encoded data and ancilla resources, realize logical operations together with repeated syndrome extraction under hardware constraints, and provide the resulting measurement stream to real-time decoding. This survey presents a full-stack view of compiler design for QEC-protected quantum computation. We organize existing work into three interacting layers: logical-level QEC compilation, physical-level QEC realization, and decoder runtime integration. At the logical level, we review surface-code lattice-surgery compilers, beyond-surface-code code-surgery frameworks including emerging qLDPC approaches, and compilation support for non-Clifford operations such as magic-state distillation and code switching. At the physical level, we survey hardware-aware QEC realization on superconducting, trapped-ion, and neutral-atom platforms. We further examine decoder models, real-time decoding systems, and frame-management mechanisms that close the feedback loop during fault-tolerant execution. Finally, we identify open challenges in cross-layer optimization, qLDPC compilation, compiler-decoder co-design, runtime adaptivity, and the development of integrated and benchmarkable FTQC compilation stacks. An actively maintained paper list is available at: github.com/chenghongz/QEC-compiler-design.",
-          "authors": [
-            "Chenghong Zhu",
-            "Jiahan Chen",
-            "Keming He",
-            "Hongshun Yao",
-            "Zhaohui Yang",
-            "Jin-Guo Liu",
-            "Anbang Wu",
-            "Xiaotong Ni",
-            "Xingsheng Luan",
-            "Zhuo Fu",
-            "Shenggen Zheng",
-            "Xin Wang"
-          ],
-          "url": "http://arxiv.org/abs/2609.17465v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.17465v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-15T17:05:49Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 21.908161692294975,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
     }
