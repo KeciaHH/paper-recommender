@@ -1,6 +1,29 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-21",
+      "papers": [
+        {
+          "id": "d823404850199162",
+          "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+          "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.",
+          "authors": [
+            "Connor Dunlop",
+            "Pinar Yanardag"
+          ],
+          "url": "http://arxiv.org/abs/2612.29448v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.29448v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-17T18:59:58Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.768369370866402,
+          "reason": "Matches Reinforcement Learning."
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "papers": [
         {
@@ -6855,72 +6878,6 @@
           ],
           "score": 21.85037876984127,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-17",
-      "papers": [
-        {
-          "id": "b3a650167bdae9f8",
-          "title": "ScienceIDE: Turning World's Scientific Codebase into Agent Learnable Environments",
-          "abstract": "Scientific code repositories encode decades of human knowledge in executable models, methods, and tools. Yet fragmented toolchains, implicit domain conventions, and specialized correctness criteria make this knowledge difficult to convert into reliable learning experience-a challenge we call the scientific experience bottleneck. We introduce ScienceIDE, infrastructure for turning the world's scientific code into programmable environments for scientific agents. Guided by expert-defined scientific cases and acceptance criteria, agents transform repositories into executable environments that support task generation, execution, and scientific verification. These environments provide a shared foundation for supervised fine-tuning, reinforcement learning, and evaluation. Using verified interaction trajectories, we train PhAI-IDE-72B, PhAI-IDE-9B, and PhAI-IDE-4B. The model family shows gains in held-out scientific-code repair and across selected general-purpose benchmarks in code, reasoning, and knowledge, providing evidence of positive transfer from scientific experience to broader capabilities. ScienceIDE lays the foundation for an integrated workspace for agent learning and scientific practice, making humanity's scientific software a shared substrate for developing scientific intelligence. Code: https://github.com/aitofound/ScienceIDE",
-          "authors": [
-            "Hejia Geng",
-            "Zesen Huang",
-            "Haoyang Li",
-            "Wenbin Li",
-            "Koutian Wu",
-            "Zihan Zhou",
-            "Yuanbo Pang",
-            "Weihao Liu",
-            "Zigong Xu",
-            "Zhiping Li",
-            "Zongzheng Zhang",
-            "Chuanfei Dong",
-            "Jiankai Sun",
-            "Tianzhe Zheng",
-            "Fengyu Xie",
-            "Yue Ma",
-            "Yueheng Shi",
-            "Tong Xie",
-            "Zonglin Di",
-            "Xianrong Liu",
-            "Qucheng Gao",
-            "Yimin Liu",
-            "Jiaming Pan",
-            "Sheng Huang",
-            "Xiao-Han Ma",
-            "Lanqing Yuan",
-            "Zhenlin Zhu",
-            "Ziang Liu",
-            "Ziyang Xu",
-            "Junkai Wang",
-            "Kangkai Liang",
-            "Jiayi Xian",
-            "Zehong Zhao",
-            "Liuwei Xu",
-            "Jingxu Xie",
-            "Peijin Zhang",
-            "Qiang Gao",
-            "Chengyi Xing",
-            "Zhe Zhao",
-            "Xi Wang",
-            "Yaopeng Xing",
-            "Xing Meng",
-            "Zhenfei Yin",
-            "Yingcheng Wu",
-            "Ling Yang"
-          ],
-          "url": "http://arxiv.org/abs/2609.19134v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.19134v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-16T17:55:47Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 27.911155237268517,
-          "reason": "Matches Reinforcement Learning."
         }
       ]
     }
