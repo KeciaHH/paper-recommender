@@ -1,6 +1,79 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-22",
+      "papers": [
+        {
+          "id": "99298675c7841959",
+          "title": "SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators",
+          "abstract": "Edge artificial intelligence systems require both efficient inference and reliable prediction. Existing Bayesian uncertainty methods provide reliable predictions, but they often rely on repeated inference passes or model ensembles, making them inapplicable for real-time safety-critical edge inference. This work proposes SURE-AI, a hardware-aware quantized framework for single-pass uncertainty estimation on multi-pillar spin-orbit torque magnetic random-access memory-based compute-in-memory (CiM) accelerators. The framework estimates last-layer weight uncertainty using a Kronecker-factored (KFAC) Laplace approximation and obtains predictive uncertainty through linearized predictive inference. Network weights and KFAC factors are quantized to the conductance states and incorporate process- and voltage-induced conductance variation during estimation. The proposed framework is evaluated on a CiM-based edge system with an ARM host processor, where it maintains stable uncertainty calibration under device variation and achieves uncertainty quality comparable to Deep Ensembles, while reducing area-delay-energy product by 14.6$\\times$ over Monte Carlo Dropout and 9.1$\\times$ over Deep Ensemble on ResNet-56.",
+          "authors": [
+            "Shanmukha Mangadahalli Siddaramu",
+            "Johannes Reibold",
+            "Kamel-Eddine Sadadou",
+            "Jonathan Miquel",
+            "Guillaume Prenat",
+            "Lorena Anghel",
+            "Michael Hefenbrock",
+            "Mehdi B. Tahoori"
+          ],
+          "url": "http://arxiv.org/abs/2612.31236v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.31236v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-18T17:59:05Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 35.759059094742064,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        },
+        {
+          "id": "02c33b4889120c23",
+          "title": "Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation",
+          "abstract": "Personalized text generation requires large language models (LLMs) to produce responses that reflect individual users' preferences, which are typically inferred from their historical interactions. Prevailing approaches retrieve records that are semantically relevant to the query and condition generation on them, implicitly assuming that relevance implies usefulness. However, our empirical analysis reveals that this assumption often does not hold: records that closely match the query may contribute little to, or even degrade, the generated response, while less similar ones can be highly informative. Moreover, usefulness is not additive, as records that are individually helpful may become redundant or even conflicting when combined. These phenomena highlight the need to learn preference identification from generation quality, rather than delegating it to similarity matching. To this end, we propose Identify-Then-Generate (ITG), a curriculum reinforcement learning framework that teaches the LLM itself to identify useful preferences before generating. ITG organizes user history into coherent preference units and introduces Preference Utility Gain, which measures how much a combination of units moves the response toward what the user expects. Guided by this signal, ITG first learns to identify useful preferences and then learns to generate conditioned on them. Extensive experiments on the LaMP benchmark show that ITG consistently achieves state-of-the-art performance across diverse personalization tasks.",
+          "authors": [
+            "Hao Liu",
+            "Min Hou",
+            "Le Wu",
+            "Yuxin Liao",
+            "Yangyang Dong",
+            "Han Wu",
+            "Qiuyu Li"
+          ],
+          "url": "http://arxiv.org/abs/2612.31934v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.31934v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-19T04:21:57Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.78995525876323,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "fcaed6e8a240dee0",
+          "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+          "abstract": "Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per-unit margin. Because deployed silicon cannot be refreshed on the cadence of model releases, gains must increasingly come from the algorithmic side: pushing out the Pareto frontier of accuracy, memory footprint, and throughput within the constraints of hardware already in the field. Given the extensive work on post-training quantization, we choose it as the primary compression lever and treat it as a full inference-stack optimization problem, jointly optimizing accuracy, storage, and throughput rather than minimizing quantization error alone. We account for hardware features such as supported data formats, computational units, and the instruction set architecture, alongside structural constraints imposed by the runtime and compiler. Beyond the formats natively supported by the hardware, we treat the format design space itself -- element and scale datatypes, group size, and hierarchical scales -- as part of the optimization process, covering standardized block formats such as MXFP and NVFP as well as non-standard constructions. Algorithmically, we evaluate mixed-precision allocation and codebook-based quantization across dense and mixture-of-experts models from 4B to 35B parameters. We share insights on what works well on paper and what actually improves the Pareto frontier for models deployed on edge silicon. We demonstrate our hardware-aware quantization methodology on a many-core edge accelerator with over a thousand RISC-V cores, achieving 38%, 67%, and 24% decode speedups over the llama.cpp K-quant of equal storage at 4.3x, 3.7x and 3.3x weight-memory reduction over BF16, within one point of its mean accuracy, on Qwen3.5-35B-A3B, Qwen3.5-4B, and Llama-3.1-8B respectively.",
+          "authors": [
+            "Muhammad Ahmad",
+            "Khurram Usman Mazher",
+            "Taimur Ahmad",
+            "Nouman Amir",
+            "Saad Bin Nasir"
+          ],
+          "url": "http://arxiv.org/abs/2612.31117v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.31117v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-18T16:39:06Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.755091667493385,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "papers": [
         {
@@ -6799,84 +6872,6 @@
             "neurosim"
           ],
           "score": 21.77888955687831,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-18",
-      "papers": [
-        {
-          "id": "43263036e56bc8fe",
-          "title": "Score Centering Stabilizes Off-policy Reinforcement Learning",
-          "abstract": "Reinforcement learning (RL) of large language models is notoriously sensitive to small differences between training and inference engines, often referred to as the training-inference mismatch (TIM). However, completely eliminating TIM is impractical, as it would come at a major cost to rollout efficiency. In this paper, we show that the instability of RL under TIM is primarily caused by drift: a persistent bias between training and inference engines that accumulates with every training step. We derive an additive \"score centering\" correction term that stabilizes RL under TIM by canceling drift. When training models from 0.6B to 30B parameters, score centering alone matches or outperforms methods based on importance sampling under quantization, with the gap growing as the mismatch becomes more severe. Because the correction is additive, score centering also composes with importance sampling -- their composition outperforms pure importance-sampling baselines in our staleness experiments.",
-          "authors": [
-            "Martin Marek",
-            "Max Ryabinin"
-          ],
-          "url": "http://arxiv.org/abs/2609.20807v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.20807v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-17T17:58:17Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 27.911436145006615,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "06fb770e2f938e32",
-          "title": "Should This Case Be Adapted? Prediction Fragmentation Controls Test-Time Adaptation",
-          "abstract": "Episodic test-time adaptation resets a frozen segmenter to source weights $M_0$ on each case and adapts for a fixed step count. A fixed horizon conflates a cohort-level question, how far to adapt, with an irreducibly per-case one, whether this case should be adapted at all. Cohort means hide that decision: on cross-vendor cardiac MRI the mean $Δ$Dice from adaptation is statistically indistinguishable from zero while 58.7% of cases are individually made worse. We quantify this harm as harmful accepted area (HA), the harmful fraction of the edited area a controller deploys. Held-out tuning gives a stronger baseline than a fixed horizon, but the budget it selects transfers on neither of the two main medical benchmarks, and no global budget can condition on the case. We show that prediction fragmentation---the disagreement geometry between $M_0$ and the adapted mask $M_k$---predicts HA with no labels or extra backward passes at decision time, comparably on three benchmarks (Spearman $ρ$ 0.50--0.60), at a quarter of gradient-norm's latency. A case-level router built on it cuts HA from 0.228 to 0.139 on a benchmark that took no part in its design, with the design frozen and only cut-points recalibrated there. On the cardiac benchmark the design was selected on, the router cuts HA from 0.129 to 0.013 at matched Dice and 1.10 deployed updates, against the retrospective-best budget found post hoc on evaluation labels, and reduces that 58.7% to 20.0%, an upper bound we quantify. Where the retained cases are not net-helped (as on prostate), the router still cuts HA but concedes accuracy, a boundary we report. Thresholds are fit once on a labeled split disjoint from evaluation; decisions use no labels or gradients. The template ports across architecture and domain (nnU-Net$\\to$SegFormer, Cityscapes$\\to$ACDC) with coordinate, thresholds and per-bucket actions instantiated per domain.",
-          "authors": [
-            "Lili Wang",
-            "Jing Li",
-            "Xiaowen Sun",
-            "Xiangyu Hu",
-            "Zhuangzhuang Gu",
-            "Jian Liu",
-            "Srihari Nelakuditi",
-            "Yan Tong"
-          ],
-          "url": "http://arxiv.org/abs/2609.20700v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.20700v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-17T17:02:53Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.908688129133598,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "4c76b3d86d2b24e5",
-          "title": "From Models to Systems: A Comprehensive Survey of Efficient Multimodal Learning",
-          "abstract": "The rapid expansion of multimodal models has surfaced formidable bottlenecks in computation, memory, and deployment, catalyzing the rise of Efficient Multimodal Learning (EML) as a pivotal research frontier. Despite intensive progress, a cohesive understanding of what, how, and where efficiency is manifested across the learning stack remains fragmented. This survey systematizes the EML landscape by introducing the first structured, model-to-system taxonomy. We distill insights from over 300 seminal works into three hierarchical levels--model, algorithm, and system--addressing architectural parsimony, execution refinement, and hardware-aware orchestration, respectively. Moving beyond a purely categorical review, we offer a methodological synthesis of the vertical synergies between these layers, elucidating how cross-layer co-design contributes to the fundamental \"Efficiency-Utility-Privacy\" trade-off. Through an integrative case study of Multimodal Large Language Models (MLLMs), we trace the field's evolutionary trajectory from initial structural adjustments to modern full-stack resource orchestration. Furthermore, we provide a holistic discussion and application-specific optimization blueprints for diverse domains and posit a paradigm shift toward self-regulating intelligence, where efficiency is an intrinsic, emergent property of the model's fundamental design rather than a post-hoc constraint. Finally, we present open challenges and future directions that will define the trajectory of EML research. This survey establishes a structured framework for multimodal systems that are not only high-performing and generalizable but natively efficient and ready for ubiquitous deployment. A continuously updated version is available at https://github.com/pwang322/Efficient-Multimodal-Learning-Survey.",
-          "authors": [
-            "Pan Wang",
-            "Siwei Song",
-            "Hui Ji",
-            "Siqi Cao",
-            "Heng Yu",
-            "Zhijian Liu",
-            "Huanrui Yang",
-            "Yingyan Celine Lin",
-            "Beidi Chen",
-            "Mohit Bansal",
-            "Xiaoming Liu",
-            "Pengfei Zhou",
-            "Ming-Hsuan Yang",
-            "Tianlong Chen",
-            "Jingtong Hu"
-          ],
-          "url": "http://arxiv.org/abs/2609.19445v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.19445v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-16T21:27:22Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 21.85037876984127,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
