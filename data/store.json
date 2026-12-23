@@ -1,6 +1,29 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-23",
+      "papers": [
+        {
+          "id": "b09ecd0df64c7343",
+          "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+          "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases $+44.2$ pp of its own refusals and 510B-class DeepSeek-V4.1-Flash executes online live self-surgery to reach $92.5\\%$ HarmBench ($+74.6$ pp) with intact GSM8K and MMLU-Pro, far surpassing offline recursion ($26.7\\%$). Turning to defense, mechanistic auditing reveals that structural coupling does not guarantee runtime protection, exposing SwiGLU reader bypasses and inert LLM-designed switches. Distilling these audits yields two deterministic, zero-LLM $5\\%$ weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, that block $96.4\\%$ of \\texttt{Qwen3-4B-SafeRL} attack gains across three seeds inside a trusted execution boundary and halt autonomous live self-surgery at both 27B and 510B scale ($0$ live weight updates). Finally, on weight-sharing looped Transformers, shared-weight edits compound monotonically with test-time loop depth, preferred $5\\%$ lock placement tracks per-pass logit-lens readability, and $4$-pass recurrence destabilizes nonzero defense implants. Code is available at: https://github.com/xuyd16shenqi/wsp-safety",
+          "authors": [
+            "Baiyang Dai",
+            "Yuanda Xu"
+          ],
+          "url": "http://arxiv.org/abs/2612.35476v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.35476v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-21T18:49:51Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.90767087466931,
+          "reason": "Matches Reinforcement Learning."
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "papers": [
         {
@@ -6794,84 +6817,6 @@
             "neurosim"
           ],
           "score": 21.707681216104497,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-19",
-      "papers": [
-        {
-          "id": "43263036e56bc8fe",
-          "title": "Score Centering Stabilizes Off-policy Reinforcement Learning",
-          "abstract": "Reinforcement learning (RL) of large language models is notoriously sensitive to small differences between training and inference engines, often referred to as the training-inference mismatch (TIM). However, completely eliminating TIM is impractical, as it would come at a major cost to rollout efficiency. In this paper, we show that the instability of RL under TIM is primarily caused by drift: a persistent bias between training and inference engines that accumulates with every training step. We derive an additive \"score centering\" correction term that stabilizes RL under TIM by canceling drift. When training models from 0.6B to 30B parameters, score centering alone matches or outperforms methods based on importance sampling under quantization, with the gap growing as the mismatch becomes more severe. Because the correction is additive, score centering also composes with importance sampling -- their composition outperforms pure importance-sampling baselines in our staleness experiments.",
-          "authors": [
-            "Martin Marek",
-            "Max Ryabinin"
-          ],
-          "url": "http://arxiv.org/abs/2609.20807v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.20807v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-17T17:58:17Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 27.839946931216932,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "06fb770e2f938e32",
-          "title": "Should This Case Be Adapted? Prediction Fragmentation Controls Test-Time Adaptation",
-          "abstract": "Episodic test-time adaptation resets a frozen segmenter to source weights $M_0$ on each case and adapts for a fixed step count. A fixed horizon conflates a cohort-level question, how far to adapt, with an irreducibly per-case one, whether this case should be adapted at all. Cohort means hide that decision: on cross-vendor cardiac MRI the mean $Δ$Dice from adaptation is statistically indistinguishable from zero while 58.7% of cases are individually made worse. We quantify this harm as harmful accepted area (HA), the harmful fraction of the edited area a controller deploys. Held-out tuning gives a stronger baseline than a fixed horizon, but the budget it selects transfers on neither of the two main medical benchmarks, and no global budget can condition on the case. We show that prediction fragmentation---the disagreement geometry between $M_0$ and the adapted mask $M_k$---predicts HA with no labels or extra backward passes at decision time, comparably on three benchmarks (Spearman $ρ$ 0.50--0.60), at a quarter of gradient-norm's latency. A case-level router built on it cuts HA from 0.228 to 0.139 on a benchmark that took no part in its design, with the design frozen and only cut-points recalibrated there. On the cardiac benchmark the design was selected on, the router cuts HA from 0.129 to 0.013 at matched Dice and 1.10 deployed updates, against the retrospective-best budget found post hoc on evaluation labels, and reduces that 58.7% to 20.0%, an upper bound we quantify. Where the retained cases are not net-helped (as on prostate), the router still cuts HA but concedes accuracy, a boundary we report. Thresholds are fit once on a labeled split disjoint from evaluation; decisions use no labels or gradients. The template ports across architecture and domain (nnU-Net$\\to$SegFormer, Cityscapes$\\to$ACDC) with coordinate, thresholds and per-bucket actions instantiated per domain.",
-          "authors": [
-            "Lili Wang",
-            "Jing Li",
-            "Xiaowen Sun",
-            "Xiangyu Hu",
-            "Zhuangzhuang Gu",
-            "Jian Liu",
-            "Srihari Nelakuditi",
-            "Yan Tong"
-          ],
-          "url": "http://arxiv.org/abs/2609.20700v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.20700v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-17T17:02:53Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.837198915343915,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "4c76b3d86d2b24e5",
-          "title": "From Models to Systems: A Comprehensive Survey of Efficient Multimodal Learning",
-          "abstract": "The rapid expansion of multimodal models has surfaced formidable bottlenecks in computation, memory, and deployment, catalyzing the rise of Efficient Multimodal Learning (EML) as a pivotal research frontier. Despite intensive progress, a cohesive understanding of what, how, and where efficiency is manifested across the learning stack remains fragmented. This survey systematizes the EML landscape by introducing the first structured, model-to-system taxonomy. We distill insights from over 300 seminal works into three hierarchical levels--model, algorithm, and system--addressing architectural parsimony, execution refinement, and hardware-aware orchestration, respectively. Moving beyond a purely categorical review, we offer a methodological synthesis of the vertical synergies between these layers, elucidating how cross-layer co-design contributes to the fundamental \"Efficiency-Utility-Privacy\" trade-off. Through an integrative case study of Multimodal Large Language Models (MLLMs), we trace the field's evolutionary trajectory from initial structural adjustments to modern full-stack resource orchestration. Furthermore, we provide a holistic discussion and application-specific optimization blueprints for diverse domains and posit a paradigm shift toward self-regulating intelligence, where efficiency is an intrinsic, emergent property of the model's fundamental design rather than a post-hoc constraint. Finally, we present open challenges and future directions that will define the trajectory of EML research. This survey establishes a structured framework for multimodal systems that are not only high-performing and generalizable but natively efficient and ready for ubiquitous deployment. A continuously updated version is available at https://github.com/pwang322/Efficient-Multimodal-Learning-Survey.",
-          "authors": [
-            "Pan Wang",
-            "Siwei Song",
-            "Hui Ji",
-            "Siqi Cao",
-            "Heng Yu",
-            "Zhijian Liu",
-            "Huanrui Yang",
-            "Yingyan Celine Lin",
-            "Beidi Chen",
-            "Mohit Bansal",
-            "Xiaoming Liu",
-            "Pengfei Zhou",
-            "Ming-Hsuan Yang",
-            "Tianlong Chen",
-            "Jingtong Hu"
-          ],
-          "url": "http://arxiv.org/abs/2609.19445v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.19445v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-16T21:27:22Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 21.77888955687831,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
