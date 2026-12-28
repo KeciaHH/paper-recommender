@@ -1,6 +1,77 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-28",
+      "papers": [
+        {
+          "id": "307dc87862cf4d83",
+          "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+          "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+          "authors": [
+            "Zhexuan Xu",
+            "Yuchen Yan",
+            "Zuojun Li",
+            "Ke Cheng",
+            "Changwei Peng",
+            "Hao Lin",
+            "Chunyang Zhu",
+            "Zhen Guo",
+            "Zhanpeng Huang",
+            "Ranwen Jia",
+            "Caizimu Shen",
+            "Jialin Zhang",
+            "Xu Fu",
+            "Lei Ke",
+            "Zhijun Chen",
+            "Yanghao Li",
+            "Wenhao Tang",
+            "Wenbo Li",
+            "Yinuo Chen",
+            "Qi Yao",
+            "Ke Yang",
+            "Weiyang Wang",
+            "Shengbang Liu",
+            "Yufan Chen",
+            "Haoyang Yu",
+            "Tianlin Li",
+            "Quanlu Zhang",
+            "Boxun Li",
+            "Feng Gao",
+            "Chao Yu",
+            "Yu Wang"
+          ],
+          "url": "http://arxiv.org/abs/2612.41437v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.41437v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-24T18:58:11Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 35.765407475198415,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "4cc2843acfa03c3e",
+          "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+          "abstract": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet interactions, overlook physical resource boundaries, or fail to isolate shared resources. In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry, and insufficient die-level isolation. Based on these findings, we propose three design guidelines for chiplet-aware LLM serving: selecting resource-efficient transports according to physical datapaths, coordinating execution through hardware-aware queue placement and synchronization management, and respecting physical resource boundaries through topology-aware placement and die-level partitioning. We build a chiplet-aware serving system atop vLLM and evaluate disaggregated prefill-decode serving across four LLMs ranging from 30B to 671B parameters on an eight-GPU MI300X server. Our prototype achieves up to 5.08x the throughput and 16.3x lower tail latency of colocated serving, while eliminating observed runtime crashes under tensor-parallel serving.",
+          "authors": [
+            "Chihan Cui",
+            "Yang Zhou",
+            "Ming Liu"
+          ],
+          "url": "http://arxiv.org/abs/2612.39729v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.39729v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-23T18:48:25Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.693494446097883,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "papers": [
         {
@@ -6832,89 +6903,6 @@
           ],
           "score": 35.83690422949735,
           "reason": "Matches Reinforcement Learning."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-26",
-      "papers": [
-        {
-          "id": "b09854e22c2c0d5b",
-          "title": "T-Backdoor: Exploiting Temporal Redundancy in Neuromorphic Data for Spike-preserving Backdoor Attacks on SNNs",
-          "abstract": "Backdoor attacks are a serious security threat to deep neural networks (DNNs) and remain largely underexplored for spiking neural networks (SNNs). Existing attacks primarily introduce spatiotemporal triggers that induce deviations in the spike distribution of poisoned samples relative to their clean counterparts. To address this limitation, this work proposes a novel backdoor attack on SNNs, termed \\textbf{T-Backdoor}, which operates using purely temporal triggers such as \\textit{Rate}, \\textit{Latency}, and \\textit{Jitter} without introducing any spatial perturbation, making the shift in spike distributions significantly harder to detect. Through extensive experiments on three benchmark neuromorphic datasets: N-MNIST, CIFAR10-DVS, and N-Caltech101, and evaluation against seven baseline backdoor defense methods, we demonstrate that T-Backdoor achieves a near-perfect 100\\% attack success rate (ASR) in both single target and multi target settings with only minor degradation in clean accuracy, while remaining robust against existing backdoor detection and mitigation techniques. The codes are available at https://github.com/SiSL-URI/T-Backdoor .",
-          "authors": [
-            "Abdullah Arafat Miah",
-            "Kevin Vu",
-            "Yu Bi"
-          ],
-          "url": "http://arxiv.org/abs/2609.30119v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.30119v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T16:56:40Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 43.90687739996693,
-          "reason": "Matches SNN / Neuromorphic."
-        },
-        {
-          "id": "9a613a36a118a940",
-          "title": "Graph-Based Inference and Topology-Aware Multi-Agent Reinforcement Learning for Large-Scale Railway Network Management",
-          "abstract": "Modern infrastructure asset management constitutes a complex sequential decision-making problem, characterized by long planning horizons and system-level interactions, such as spatial deterioration correlations and economies of scale. While deep reinforcement learning has shown promise in optimizing maintenance policies, scaling to real-world networks remains challenging. Centralized approaches become computationally intractable in large-scale systems, whereas decentralized approaches often fail to capture essential coordination mechanisms. To address these challenges, we propose a graph-based framework that integrates accurate environment modeling with scalable decision support. First, we employ a hierarchical Bayesian model leveraging a Gaussian Process on Graph kernel to infer a realistic, spatially correlated networked environment of railway maintenance planning from real-world data provided by the Swiss Federal Railways. Second, we introduce a topology-aware Multi-Agent Reinforcement Learning (MARL) framework by integrating graph neural networks and graph Transformers to optimize network-level policies. A central contribution of this work is the demonstration of scalability through zero-shot transfer learning: graph-based agents, trained only on small network portions, are successfully deployed in a zero-shot manner on large-scale unseen networks without any retraining. Numerical results indicate that the proposed method significantly outperforms optimized heuristics and standard MARL baselines, reducing computational training time while maintaining superior performance on large-scale networks.",
-          "authors": [
-            "Giacomo Arcieri",
-            "Gregory Duthé",
-            "Christophe Muller",
-            "Konstantinos G. Papakonstantinou",
-            "Daniel Straub",
-            "Eleni Chatzi"
-          ],
-          "url": "http://arxiv.org/abs/2609.30150v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.30150v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T17:12:39Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 35.90767022486773,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "4642733fe701ef38",
-          "title": "Online Task Adaptation via Self-Organisation",
-          "abstract": "Neural networks are typically adapted by computing gradients and updating model parameters. We investigate whether task-specific adaptation can instead emerge from a meta-learned self-organising process that requires no gradients at adaptation time. We instantiate this idea with a Neural Cellular Automaton in which locally interacting recurrent cells maintain both a recurrent state and a fast associative memory. During meta-training, backpropagation is used to learn the recurrent dynamics together with how the memory is read and written. Once training is complete, the slow model parameters remain fixed, and online adaptation occurs only through cellwise memory updates driven by local prediction errors and a delta rule. We evaluate whether the learned mechanism can adapt to semantically distinct held-out classification tasks. A single pass over the support data produces substantial improvements in held-out performance without gradient computation or parameter updates during adaptation, and the mechanism remains effective across large changes in the number of examples processed jointly. These results show that task-specific adaptation can be achieved through explicit fast-memory updates while keeping the slow model parameters fixed.",
-          "authors": [
-            "Krsto Proroković"
-          ],
-          "url": "http://arxiv.org/abs/2609.29281v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.29281v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T09:17:10Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.884084741236773,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "dcae90df046f7b08",
-          "title": "A Rapid Pipeline for Training and Deploying ML Models on WeBe Band",
-          "abstract": "Developing optimized machine-learning algorithms for edge devices with limited computational and memory resources is challenging, time-consuming, and highly dependent on device-specific constraints. In this work, we streamline an edge ML workflow to enable rapid development, optimization, and deployment of machine-learning (ML) models directly on the WeBe Band, a wrist-worn wearable device designed for multimodal physiological data monitoring. The proposed system automatically generates hardware-efficient ML models that can be easily integrated into the WeBe core firmware, supporting AutoML, hardware-aware quantization, and performance profiling to build models that meet desired latency targets while remaining compatible with device memory and power limitations. The proposed framework tightly integrates the open-source Piccolo AI ecosystem with an automated pipeline that generates deployable firmware artifacts, performs hardware-aware model compilation, and supports over-the-air (OTA) deployment. The system supports multiple lightweight model classes, including classical machine-learning algorithms and neural networks, and provides built-in on-device profiling tools to evaluate inference latency and memory footprint under realistic execution conditions. Experimental results demonstrate clear trade-offs between model complexity and deployability on a microcontroller, showing that classical models offer strong real-time performance while lightweight neural networks require careful resource management. Rather than proposing new learning architectures, the current work mainly focuses on system-level automation, deployability, and enabling researchers and developers to rapidly iterate on models and evaluate them directly on target hardware. Although demonstrated on the WeBe Band platform, the workflow is designed to be extensible to other ML-powered edge devices.",
-          "authors": [
-            "Ehsan Kourkchi",
-            "Asmita Asmita",
-            "Houman Homayoun",
-            "Mahdi Eslamimehr"
-          ],
-          "url": "http://arxiv.org/abs/2609.29084v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.29084v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T06:10:59Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.874849456845237,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
     }
