@@ -1,6 +1,59 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-29",
+      "papers": [
+        {
+          "id": "c6be886dc6805951",
+          "title": "Strain-Driven Phase Transitions and Morphotropic Phases in CuInP2Se6 Thin Films",
+          "abstract": "Strain- and size-driven phase transitions, reentrant phases, and morphotropic phase boundaries in epitaxial van der Waals CuInP2Se6 thin films are studied theoretically using the Landau-Ginzburg-Devonshire formalism. We analyze how misfit strain resulting from film-substrate lattice mismatch and finite-size effects reshape the phase diagrams and order parameters of CuInP2Se6 films and examine the resulting domain configurations across reentrant and morphotropic phases. We show that misfit strain governs the competition between polar and antipolar order in epitaxial CuInP2Se6 thin films: antipolar ordering prevails under large compressive misfit strains, polar ordering dominates under large tensile misfit strains, and mixed polar-antipolar states, coexisting orderings, and reentrant and morphotropic phases emerge at small and intermediate misfit strains. Film thickness controls the crossover between antipolar and polar states in CuInP2Se6 films compressed by intermediate misfit strains: antipolar ordering prevails at small thicknesses due to strong depolarization fields and unrelaxed compressive misfit strain, whereas polar ordering becomes dominant in thicker films as depolarization fields weaken and misfit strain relaxes. These findings clarify the interplay between elastic stresses and polar/antipolar ordering in CuInP2Se6 thin films and open possibilities for their strain engineering in nanoscale nonvolatile memories, negative capacitance elements, and neuromorphic computing",
+          "authors": [
+            "Anna N. Morozovska",
+            "Eugene A. Eliseev",
+            "Rahul Rao",
+            "Michael A. Susner",
+            "Yulian M. Vysochanskii",
+            "Venkatraman Gopalan",
+            "Long-Qing Chen",
+            "Dean R. Evans"
+          ],
+          "url": "http://arxiv.org/abs/2612.42924v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.42924v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-26T16:48:15Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 27.823646417824072,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "ef9728fc71895df1",
+          "title": "ResiSpec-CIM: Co-Designing SRAM Compute-in-Memory and 3D Near-Memory Processing for Speculative Inference of Hybrid Linear-Attention and Fine-Grained MoE LLMs",
+          "abstract": "Hybrid Gated Delta Network (GDN) and Mixture-of-Experts (MoE) models pose three challenges for speculative decoding on edge accelerators. Large block-diffusion draft models exceed on-chip compute-in-memory (CIM) capacity, concurrent expert requests contend for near-memory processing (NMP) banks, and partial acceptance requires committing a prefix of recurrent state updates. We present ResiSpec-CIM, which pins draft entry projections in SRAM-CIM and executes the remaining draft layers in place across 16 hybrid-bonded DRAM-NMP channels. Co-activation-aware expert placement, selective replication and two-way spill reduce peak bank queue depth by 20.6-22.2%. An on-die controller selects verification width in three cycles. A 64-slice, 1,024-lane engine commits accepted GDN updates in groups of up to eight while the next draft runs, reducing mean exposed stall from 27.855 to 0.697 microseconds relative to a synchronous periodic DeltaLog baseline. Our 28 nm model with 18 MiB of draft CIM projects 1,340.17 tokens/s on Qwen3.6-35B-A3B and 1,025.81 tokens/s on Qwen3-30B-A3B, corresponding to 1.27x and 1.84x the throughput of autoregressive decoding on the same hardware. Removing the draft CIM reduces logic die area by 41.9-45.1% at a throughput cost of 0.2-0.8%. Reallocating the saved area to KV SRAM or additional NMP channels yields 1.01-1.37x the throughput of the 18 MiB design. We evaluate the digital RTL through co-simulation, hardware-in-the-loop tests, physical design and FPGA implementation. Code is available at https://github.com/xzktx003/ResiSpec-CIM.",
+          "authors": [
+            "Zukang Xu",
+            "Xing Hu",
+            "Jiangyong Yu",
+            "Chen Xu",
+            "Chuyuan Wei",
+            "Jing Huang",
+            "Xin Si",
+            "Dawei Yang"
+          ],
+          "url": "http://arxiv.org/abs/2612.42243v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.42243v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-25T15:58:33Z",
+          "topics": [
+            "neurosim"
+          ],
+          "score": 27.749752568617726,
+          "reason": "Matches NeuroSim / Hardware-aware DNN."
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "papers": [
         {
@@ -6876,33 +6929,6 @@
           ],
           "score": 27.73238370701058,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-27",
-      "papers": [
-        {
-          "id": "9a613a36a118a940",
-          "title": "Graph-Based Inference and Topology-Aware Multi-Agent Reinforcement Learning for Large-Scale Railway Network Management",
-          "abstract": "Modern infrastructure asset management constitutes a complex sequential decision-making problem, characterized by long planning horizons and system-level interactions, such as spatial deterioration correlations and economies of scale. While deep reinforcement learning has shown promise in optimizing maintenance policies, scaling to real-world networks remains challenging. Centralized approaches become computationally intractable in large-scale systems, whereas decentralized approaches often fail to capture essential coordination mechanisms. To address these challenges, we propose a graph-based framework that integrates accurate environment modeling with scalable decision support. First, we employ a hierarchical Bayesian model leveraging a Gaussian Process on Graph kernel to infer a realistic, spatially correlated networked environment of railway maintenance planning from real-world data provided by the Swiss Federal Railways. Second, we introduce a topology-aware Multi-Agent Reinforcement Learning (MARL) framework by integrating graph neural networks and graph Transformers to optimize network-level policies. A central contribution of this work is the demonstration of scalability through zero-shot transfer learning: graph-based agents, trained only on small network portions, are successfully deployed in a zero-shot manner on large-scale unseen networks without any retraining. Numerical results indicate that the proposed method significantly outperforms optimized heuristics and standard MARL baselines, reducing computational training time while maintaining superior performance on large-scale networks.",
-          "authors": [
-            "Giacomo Arcieri",
-            "Gregory Duthé",
-            "Christophe Muller",
-            "Konstantinos G. Papakonstantinou",
-            "Daniel Straub",
-            "Eleni Chatzi"
-          ],
-          "url": "http://arxiv.org/abs/2609.30150v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.30150v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T17:12:39Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 35.83690422949735,
-          "reason": "Matches Reinforcement Learning."
         }
       ]
     }
