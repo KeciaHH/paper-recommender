@@ -1,6 +1,84 @@
 {
   "recommendations": [
     {
+      "date": "2026-12-30",
+      "papers": [
+        {
+          "id": "2ca6b9f1b14e3bfa",
+          "title": "Scalable photonic neural processing on networking chiplets",
+          "abstract": "Modern large-scale artificial intelligence (AI) systems rely on thousands of electronic processors interconnected by optical networks, collectively operating as a single computer. Yet these networks primarily transport rather than process information. Here we demonstrate a scalable photonic computing architecture based on optical networking chiplets, in which light enables both communication and computation. We construct a programmable system integrating semiconductor membrane laser arrays, a reconfigurable Mach-Zehnder interferometer mesh, silicon photonic receivers, field-programmable electronics and error-tolerant software. Streaming both operands of matrix multiplication across wavelength, space and time enables products between dynamically changing matrices. Using this system, we execute pretrained transformer language models with over 100 million parameters, including GPT-2 and OPT-125M, performing both dynamic matrix products within attention as well as conventional linear projections on photonic hardware. The same system supports deep learning, generative AI, spiking neural networks, reservoir computing, combinatorial optimization and probabilistic computing, and switches between data transmission and computation along a common optical path. Expanding wavelength and spatial dimensions together increases parallel multiplications quadratically while input modulators grow linearly, allowing throughput and energy efficiency to improve by adding chiplets without increasing the number of modulators per chiplet. System-level modelling predicts energy efficiencies of several tens of trillion operations per second per watt with several tens of chiplets under projected device parameters. Our approach lays the foundation for optical in-network computing, in which electronic and photonic processors cooperate and optical networks evolve into computational fabrics.",
+          "authors": [
+            "Mitsumasa Nakajima",
+            "Hidetaka Nishi",
+            "Yasuhiro Fujiwara",
+            "Taishi Sumiya",
+            "Shiori Konisho",
+            "Takuro Fujii",
+            "Nikolaos-Panteleimon Diamantopoulos",
+            "Satoshi Kawakami",
+            "Hideyuki Kawashima",
+            "Takasumi Tanabe",
+            "Shinji Matsuo",
+            "Toshikazu Hashimoto"
+          ],
+          "url": "http://arxiv.org/abs/2612.45924v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.45924v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T04:39:09Z",
+          "topics": [
+            "snn"
+          ],
+          "score": 35.935519239417985,
+          "reason": "Matches SNN / Neuromorphic."
+        },
+        {
+          "id": "e6767dc2f5176ba2",
+          "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+          "abstract": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact working representations and as native indices for retrieving paired verbatim text, balancing efficiency and information fidelity. Through dedicated memory tokens, MemGist autonomously determines what to retain, when to recall latent memories, and when to retrieve verbatim details, enabling adaptive memory management across diverse scenarios. Through three stages of supervised fine-tuning, MemGist progressively learns to encode and utilize latent memories, autonomously manage memory storage and recall, and retrieve verbatim details when needed. We then employ reinforcement learning to further explore and refine memory management strategies. Across diverse benchmarks, MemGist outperforms other native memory architectures. With a 128K-token history, MemGist achieves a $3.66\\times$ decoding speedup over the full KV cache baseline. Further analysis also shows that MemGist exhibits strong contextualized recall capabilities. These results demonstrate the effectiveness and efficiency of MemGist in long-term memory tasks.",
+          "authors": [
+            "Kaining Liu",
+            "Wuqiang Zheng",
+            "Xiang Yu",
+            "Wenjie Wang",
+            "Sunhao Dai",
+            "Xinyu Lin",
+            "Siqi Wu",
+            "Yang Zhang",
+            "Fuli Feng",
+            "Xiangnan He"
+          ],
+          "url": "http://arxiv.org/abs/2612.45943v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.45943v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T04:55:20Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.936321984126984,
+          "reason": "Matches Reinforcement Learning."
+        },
+        {
+          "id": "0131472ef231c7a9",
+          "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+          "abstract": "Data agents have shown promise in automating model development, yet maintaining model effectiveness under evolving data distributions requires continuous monitoring and adaptive model updates. Extending data agents to online adaptation is challenging due to delayed and sparse feedback that obscures the contribution of individual updates, and limited drift environments that hinder the learning of transferable adaptation strategies. To address these challenges, we propose CoEMA, an online data agent that jointly evolves adaptation skills and learning environments through a bidirectional loop. Specifically, CoEMA employs counterfactual attribution and replay-based validation to extract reliable learning signals from delayed feedback, while combining realism-calibrated and feedback-driven environment generation to expand limited real-world drift scenarios and expose unresolved adaptation challenges. Experiments show that CoEMA achieves the best average accuracy and learns transferable adaptation skills that generalize beyond the drift patterns encountered during training.",
+          "authors": [
+            "Fangfei Liu",
+            "Fan Liu",
+            "Jindong Han"
+          ],
+          "url": "http://arxiv.org/abs/2612.45872v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.45872v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T03:47:59Z",
+          "topics": [
+            "tta"
+          ],
+          "score": 27.93298121031746,
+          "reason": "Matches Test-Time Adaptation."
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "papers": [
         {
@@ -6845,89 +6923,6 @@
             "neurosim"
           ],
           "score": 27.82411801173942,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-28",
-      "papers": [
-        {
-          "id": "b09854e22c2c0d5b",
-          "title": "T-Backdoor: Exploiting Temporal Redundancy in Neuromorphic Data for Spike-preserving Backdoor Attacks on SNNs",
-          "abstract": "Backdoor attacks are a serious security threat to deep neural networks (DNNs) and remain largely underexplored for spiking neural networks (SNNs). Existing attacks primarily introduce spatiotemporal triggers that induce deviations in the spike distribution of poisoned samples relative to their clean counterparts. To address this limitation, this work proposes a novel backdoor attack on SNNs, termed \\textbf{T-Backdoor}, which operates using purely temporal triggers such as \\textit{Rate}, \\textit{Latency}, and \\textit{Jitter} without introducing any spatial perturbation, making the shift in spike distributions significantly harder to detect. Through extensive experiments on three benchmark neuromorphic datasets: N-MNIST, CIFAR10-DVS, and N-Caltech101, and evaluation against seven baseline backdoor defense methods, we demonstrate that T-Backdoor achieves a near-perfect 100\\% attack success rate (ASR) in both single target and multi target settings with only minor degradation in clean accuracy, while remaining robust against existing backdoor detection and mitigation techniques. The codes are available at https://github.com/SiSL-URI/T-Backdoor .",
-          "authors": [
-            "Abdullah Arafat Miah",
-            "Kevin Vu",
-            "Yu Bi"
-          ],
-          "url": "http://arxiv.org/abs/2609.30119v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.30119v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T16:56:40Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 43.764411650132274,
-          "reason": "Matches SNN / Neuromorphic."
-        },
-        {
-          "id": "9a613a36a118a940",
-          "title": "Graph-Based Inference and Topology-Aware Multi-Agent Reinforcement Learning for Large-Scale Railway Network Management",
-          "abstract": "Modern infrastructure asset management constitutes a complex sequential decision-making problem, characterized by long planning horizons and system-level interactions, such as spatial deterioration correlations and economies of scale. While deep reinforcement learning has shown promise in optimizing maintenance policies, scaling to real-world networks remains challenging. Centralized approaches become computationally intractable in large-scale systems, whereas decentralized approaches often fail to capture essential coordination mechanisms. To address these challenges, we propose a graph-based framework that integrates accurate environment modeling with scalable decision support. First, we employ a hierarchical Bayesian model leveraging a Gaussian Process on Graph kernel to infer a realistic, spatially correlated networked environment of railway maintenance planning from real-world data provided by the Swiss Federal Railways. Second, we introduce a topology-aware Multi-Agent Reinforcement Learning (MARL) framework by integrating graph neural networks and graph Transformers to optimize network-level policies. A central contribution of this work is the demonstration of scalability through zero-shot transfer learning: graph-based agents, trained only on small network portions, are successfully deployed in a zero-shot manner on large-scale unseen networks without any retraining. Numerical results indicate that the proposed method significantly outperforms optimized heuristics and standard MARL baselines, reducing computational training time while maintaining superior performance on large-scale networks.",
-          "authors": [
-            "Giacomo Arcieri",
-            "Gregory Duthé",
-            "Christophe Muller",
-            "Konstantinos G. Papakonstantinou",
-            "Daniel Straub",
-            "Eleni Chatzi"
-          ],
-          "url": "http://arxiv.org/abs/2609.30150v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.30150v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T17:12:39Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 35.76520447420635,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "4642733fe701ef38",
-          "title": "Online Task Adaptation via Self-Organisation",
-          "abstract": "Neural networks are typically adapted by computing gradients and updating model parameters. We investigate whether task-specific adaptation can instead emerge from a meta-learned self-organising process that requires no gradients at adaptation time. We instantiate this idea with a Neural Cellular Automaton in which locally interacting recurrent cells maintain both a recurrent state and a fast associative memory. During meta-training, backpropagation is used to learn the recurrent dynamics together with how the memory is read and written. Once training is complete, the slow model parameters remain fixed, and online adaptation occurs only through cellwise memory updates driven by local prediction errors and a delta rule. We evaluate whether the learned mechanism can adapt to semantically distinct held-out classification tasks. A single pass over the support data produces substantial improvements in held-out performance without gradient computation or parameter updates during adaptation, and the mechanism remains effective across large changes in the number of examples processed jointly. These results show that task-specific adaptation can be achieved through explicit fast-memory updates while keeping the slow model parameters fixed.",
-          "authors": [
-            "Krsto Proroković"
-          ],
-          "url": "http://arxiv.org/abs/2609.29281v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.29281v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T09:17:10Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.741618991402117,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "dcae90df046f7b08",
-          "title": "A Rapid Pipeline for Training and Deploying ML Models on WeBe Band",
-          "abstract": "Developing optimized machine-learning algorithms for edge devices with limited computational and memory resources is challenging, time-consuming, and highly dependent on device-specific constraints. In this work, we streamline an edge ML workflow to enable rapid development, optimization, and deployment of machine-learning (ML) models directly on the WeBe Band, a wrist-worn wearable device designed for multimodal physiological data monitoring. The proposed system automatically generates hardware-efficient ML models that can be easily integrated into the WeBe core firmware, supporting AutoML, hardware-aware quantization, and performance profiling to build models that meet desired latency targets while remaining compatible with device memory and power limitations. The proposed framework tightly integrates the open-source Piccolo AI ecosystem with an automated pipeline that generates deployable firmware artifacts, performs hardware-aware model compilation, and supports over-the-air (OTA) deployment. The system supports multiple lightweight model classes, including classical machine-learning algorithms and neural networks, and provides built-in on-device profiling tools to evaluate inference latency and memory footprint under realistic execution conditions. Experimental results demonstrate clear trade-offs between model complexity and deployability on a microcontroller, showing that classical models offer strong real-time performance while lightweight neural networks require careful resource management. Rather than proposing new learning architectures, the current work mainly focuses on system-level automation, deployability, and enabling researchers and developers to rapidly iterate on models and evaluate them directly on target hardware. Although demonstrated on the WeBe Band platform, the workflow is designed to be extensible to other ML-powered edge devices.",
-          "authors": [
-            "Ehsan Kourkchi",
-            "Asmita Asmita",
-            "Houman Homayoun",
-            "Mahdi Eslamimehr"
-          ],
-          "url": "http://arxiv.org/abs/2609.29084v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.29084v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-24T06:10:59Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.73238370701058,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
