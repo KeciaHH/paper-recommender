@@ -1,6 +1,51 @@
 {
   "recommendations": [
     {
+      "date": "2027-01-01",
+      "papers": [
+        {
+          "id": "a9f935c922244054",
+          "title": "Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects",
+          "abstract": "Cross-subject EEG-to-image retrieval, a visual decoding task that aims to identify viewed objects from electroencephalography (EEG) signals, faces challenges in generalizing to unseen subjects due to differences in signal distributions across subjects and hubness, a phenomenon in which certain images are disproportionately retrieved at high ranks for many EEG queries. Furthermore, Cross-domain Similarity Local Scaling (CSLS), a similarity correction method, relies on a single retrieval score and therefore cannot fully exploit multiple ranking signals associated with candidate images. To address these limitations, we propose a reranking method that employs a learning-to-rank model (hereafter referred to as the Ranker) trained in a supervised manner using only source subjects to rerank candidate images for unseen target subjects. In the proposed method, after aligning target-subject EEG features with the image-gallery feature space through SCORE-based orthogonal transformation, the Ranker integrates retrieval scores and ranking information obtained from multiple retrieval methods to rerank candidate images. We further investigate its combination with Test-Time Adaptation (TTA) without using target labels. Experimental results show that the proposed method improves Top-1 retrieval accuracy from 46.60\\% to 58.20\\% (+11.60 percentage points) and Top-5 retrieval accuracy from 79.28\\% to 82.73\\% (+3.45 percentage points), compared with the conventional method using SCORE and CSLS. The proposed method also outperforms reranking with a Ranker trained using only CSLS scores, which achieves a Top-1 retrieval accuracy of 46.63\\%, demonstrating the effectiveness of integrating multiple retrieval scores and ranking information.",
+          "authors": [
+            "Yusuke Ohta",
+            "Kazuhiro Hotta"
+          ],
+          "url": "http://arxiv.org/abs/2612.49600v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.49600v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-31T02:22:06Z",
+          "topics": [
+            "tta"
+          ],
+          "score": 27.928762590112434,
+          "reason": "Matches Test-Time Adaptation."
+        },
+        {
+          "id": "450e0e35f3b452b1",
+          "title": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
+          "abstract": "Test-time training (TTT) models store information from long contexts by updating fast weights during inference. Common implementations process every chunk at full depth, even when much of the context repeats. We introduce AdaWrite, a parameter-efficient method that reduces the cost of context processing, or prefill. AdaWrite learns how many layers of a frozen TTT backbone to run for each updating chunk. An early exit skips deeper layers and leaves their fast states unchanged. We first train intermediate readouts, then train the router with a detached full-depth teacher and a penalty on computation. On LaCT, AdaWrite achieves its largest measured prefill speedup on S-NIAH-1, a retrieval task with repetitive filler. Retrieval accuracy improves beyond the training context length but falls on shorter inputs. The router concentrates deep writes near the needle without supervision on its location. Replaying the learned writes at full depth preserves nearly all of the mean retrieval gain. On other retrieval tasks and natural text, the router uses more layers and achieves quality close to the full-depth baseline. Experiments on TTT-E2E show modest computational savings with a different memory update rule.",
+          "authors": [
+            "Yuan Zhuang",
+            "Robert P. Trevino",
+            "Dan Klarman",
+            "Dongjin Song",
+            "Fei Miao",
+            "Xiaodong Liu"
+          ],
+          "url": "http://arxiv.org/abs/2612.48634v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.48634v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-30T15:23:28Z",
+          "topics": [
+            "early_exit"
+          ],
+          "score": 27.89609228587963,
+          "reason": "Matches Network Early Exit."
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "papers": [
         {
@@ -6814,79 +6859,6 @@
             "neurosim"
           ],
           "score": 27.893853139054233,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
-        }
-      ]
-    },
-    {
-      "date": "2026-09-30",
-      "papers": [
-        {
-          "id": "0cd2444534a12ab3",
-          "title": "Latency and accuracy tradeoffs in Spiking Neural Networks",
-          "abstract": "Spiking neural networks are attractive for low-power speech command recognition, yet their latency has received far less attention than their energy efficiency, and their multi-timestep execution is widely assumed to make them slower than quantized neural networks. This paper challenges the assumption that more local timesteps necessarily imply higher network latency. By overlapping computation across adjacent layers at the timestep level, SNNs may complete execution in less time than comparable bit-serial QNNs. However, this overlap relies on spikes firing on incomplete inputs, and a spike once generated cannot be withdrawn, so its error persists and reduces accuracy. Waiting for more input before firing would seem to improve accuracy at the cost of reduced overlap. Yet we find and prove that this intuition fails at some layers, where even a small increase in waiting can change spike timing and downstream computation, making the network both slower and less accurate. We therefore propose a Pipeline Delay Search method which selects each layer's delay by balancing task-level accuracy gains against added network latency. We then adapt the selected configurations through spike-based quantization-aware training and bounded tuning of firing thresholds and initial membrane potentials. Together, these steps form Falcon, a framework for Fine-grained Analysis of Latency and Controlled firing which systematically analyzes and optimizes SNN latency under a spatial analog compute-in-memory mapping with shared digital engines. We evaluate Falcon on GSCV2 and SSC, achieving competitive accuracies of 96.31 and 83.02 at modeled network-core latencies of 119.64 and 124.00us, respectively. Together, our analysis and results show that SNNs can compute more yet finish faster, and wait longer yet predict worse, highlighting why Falcon matters for both latency and accuracy.",
-          "authors": [
-            "Zhanglu Yan",
-            "Zixuan Zhu",
-            "Kaiwen Tang",
-            "Yuyang Cai",
-            "Qianhui Liu",
-            "Weng-Fai Wong"
-          ],
-          "url": "http://arxiv.org/abs/2609.35260v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.35260v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-28T14:20:46Z",
-          "topics": [
-            "snn",
-            "neurosim"
-          ],
-          "score": 53.897335304232804,
-          "reason": "Matches SNN / Neuromorphic, NeuroSim / Hardware-aware DNN."
-        },
-        {
-          "id": "fbf1c34c291443ca",
-          "title": "Harness Learning Enables Generalizable Test-Time Adaptation",
-          "abstract": "A language-model agent is jointly defined by its model and its harness, the executable program that organizes model calls, tool use, and information flow. Because different tasks call for different ways of organizing these operations, the harness needs to be adapted using feedback from the task at hand. We introduce harness learning, which trains a proposer model to revise a solver's harness using execution feedback. We formulate this process as meta-learning over executable programs, with harness revisions playing the role of weight updates in gradient-based adaptation. We train the proposer with reinforcement learning, using the task performance of revised harnesses as the reward. At test time, the proposer uses feedback from successive executions on a new task to refine the harness, without performing any parameter-space update. Experiments on reasoning and multi-hop question answering show that harness learning improves revision quality and that the ability to adapt at test time transfers to unseen tasks. Policies trained on individual revisions can continue improving harnesses over multiple rounds, while the benefits of training on revision sequences vary across settings. These findings suggest a path towards continually learning agents that turn accumulated experience into generalizable improvements.",
-          "authors": [
-            "Alvin Zhang",
-            "Xuecheng Liu",
-            "Zixuan Wang",
-            "Fahim Tajwar",
-            "Daman Arora",
-            "Ruslan Salakhutdinov",
-            "Daniel Khashabi",
-            "Yuda Song",
-            "Andrea Zanette"
-          ],
-          "url": "http://arxiv.org/abs/2609.35738v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.35738v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-28T17:52:54Z",
-          "topics": [
-            "tta",
-            "rl"
-          ],
-          "score": 45.90785779100529,
-          "reason": "Matches Test-Time Adaptation, Reinforcement Learning."
-        },
-        {
-          "id": "182b494a13622fb3",
-          "title": "IMC-CLINIC: Coupled Loss-Informed Newton Iterations for Clipping in Analog In-Memory Computing",
-          "abstract": "Analog in-memory computing (IMC) offers a promising path toward energy-efficient large language model (LLM) inference by executing matrix multiplications (MatMul) directly within memory arrays in the analog domain. Its efficiency, however, comes with an additional source of error: limited-precision analog-to-digital converters (ADCs) quantize accumulated analog partial sums, introducing output-side error distinct from conventional activation and weight quantization at the MatMul inputs. Clipping can mitigate both operand and ADC quantization errors, but the optimal clipping factors must jointly balance activation rounding and clipping, weight rounding and clipping, and ADC quantization. Existing clipping methods, designed for digital quantization, do not explicitly optimize these coupled sources of IMC error and often rely on costly search-based calibration. We introduce IMC-CLINIC (Coupled Loss-Informed Newton Iterations for Clipping), a clipping calibration framework based on an analytical surrogate for IMC MatMul output error. The surrogate jointly models operand quantization, accumulated clipping-induced bias, and ADC quantization, enabling efficient evaluation of its gradient and approximate curvature from a small calibration set. IMC-CLINIC jointly optimizes activation and weight clipping factors using a safeguarded Newton-type method. Across multiple models and datasets, it improves average zero-shot accuracy by 6.5-11.5 percentage points over the grid search baseline while reducing calibration time by factors of 10.0-12.1. Its analytical surrogate closely tracks empirical IMC output error, and its optimizer is certified within 1% of the global optimum under the loss objective across all projections on two representative models.",
-          "authors": [
-            "Yung-Chin Chen",
-            "Chia-Yu Chen",
-            "Naveen Verma"
-          ],
-          "url": "http://arxiv.org/abs/2609.35586v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.35586v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-28T16:38:47Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.90418136904762,
           "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
