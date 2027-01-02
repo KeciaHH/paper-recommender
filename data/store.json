@@ -1,6 +1,34 @@
 {
   "recommendations": [
     {
+      "date": "2027-01-02",
+      "papers": [
+        {
+          "id": "4d74e1b7a42a101c",
+          "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+          "abstract": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+          "authors": [
+            "Ziyang Xu",
+            "Haitian Zhong",
+            "Hao Zhou",
+            "Hao Qin",
+            "Chenhan Jin",
+            "Shengze Xu",
+            "Tieyong Zeng"
+          ],
+          "url": "http://arxiv.org/abs/2612.51113v1",
+          "pdfUrl": "http://arxiv.org/pdf/2612.51113v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-31T18:39:34Z",
+          "topics": [
+            "rl"
+          ],
+          "score": 27.905790930886244,
+          "reason": "Matches Reinforcement Learning."
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "papers": [
         {
@@ -6766,100 +6794,6 @@
           ],
           "score": 53.99999999917328,
           "reason": "Matches Reinforcement Learning, DVFS / Energy."
-        }
-      ]
-    },
-    {
-      "date": "2026-10-01",
-      "papers": [
-        {
-          "id": "f210eaa7ec57c0e3",
-          "title": "Unlocking the Critic: Reward-Free Policy Optimization for LLM Post-Training",
-          "abstract": "Recent approaches to reinforcement learning (RL) post-training for large language models increasingly remove the critic to reduce training instability and memory overhead. Even where a critic is trained, it is discarded once training ends, although it has learned to predict outcomes. We revisit this trend and show that a pretrained critic's ability to predict future outcomes can make it a valuable asset for efficient long-horizon reasoning. First, we find that instability in critic-based RL for long chain-of-thought reasoning is largely an optimization artifact: keeping policy updates small and low in variance restores stable convergence. Second, a well-pretrained critic estimates the posterior probability of eventual success from later trajectory states and unfinished prefixes. Its predictions provide outcome-derived, dense, per-prefix learning signals that, during policy optimization, require neither completed rollouts, step-level annotations, nor external reward labels. Building on this insight, we introduce Reward-Free Policy Optimization (RFPO), which repurposes a single calibrated, frozen critic as a rollout-level reward, a value baseline for generalized advantage estimation, and a success forecaster for unfinished prefixes. We further show that binarizing the debiased score stops the policy from exploiting the critic's length bias. Binarized, RFPO matches supervised PPO without a single label in the training loop, while cutting compute and memory overhead. This makes RFPO well suited to long-horizon reasoning tasks, where outcomes arrive late and generation dominates cost: because rollouts can be rewarded before they finish, training no longer has to pay for waiting on every trajectory to complete. Our findings challenge the prevailing critic-free paradigm and establish critic-based, reward-free optimization as a scalable and computationally efficient path for LLM post-training.",
-          "authors": [
-            "Hongyang Li",
-            "Xiao Li",
-            "Caesar Wu",
-            "Said Mammar",
-            "Grégoire Danoy",
-            "Pascal Bouvry"
-          ],
-          "url": "http://arxiv.org/abs/2609.37119v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.37119v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-29T09:28:57Z",
-          "topics": [
-            "rl"
-          ],
-          "score": 35.88269407820767,
-          "reason": "Matches Reinforcement Learning."
-        },
-        {
-          "id": "f002a2211564d05c",
-          "title": "Rho: A Foundation for Efficiently Adaptable VLA Models",
-          "abstract": "General-purpose physical AI models must combine broad visual and linguistic capabilities with precise control across robot embodiments and efficient adaptation to downstream tasks. We introduce Rho, a family of open-weights VLA models for bimanual manipulation designed for data-light task adaptation on 3 embodiments representative of dual-arm robots across research labs and the industry -- YAM Box, UR AI Trainer, and FR3 Duo. We systematically ablate Rho's action-expert architecture and training recipe, and show in controlled simulation and physical-robot experiments that embodiment midtraining improves downstream adaptation. The resulting Rho variants for YAM Box, UR AI Trainer, and FR3 Duo match or outperform existing open-weights VLAs and achieve the strongest overall performance across the tasks, embodiments, and baselines evaluated in this report. We further demonstrate the Rho model family's built-in capacity for online adaptation: an internal latent policy learns from corrective feedback to select observation-conditioned noise inputs for the frozen flow-matching action expert. With as few as 15 corrected episodes, adapting this lightweight module enables Rho to handle task situations at the fringe of its offline finetuning distribution. Together, these results position Rho as both a strong general-purpose robotic manipulation model and a practical foundation for adaptation. We release the base Rho model and the embodiment-specific checkpoints to facilitate Rho's deployment in research experiments and practical industrial use cases.",
-          "authors": [
-            "Rho Team",
-            "Simran Bagaria",
-            "Daphne Chen",
-            "Dean Fortier",
-            "Jianlong Fu",
-            "Michael Harrison",
-            "Tess Hellebrekers",
-            "Neel Joshi",
-            "Andrey Kolobov",
-            "Dalton Moore",
-            "Galen Mullins",
-            "Michael Murray",
-            "Eduardo Salinas",
-            "Reuben Tan"
-          ],
-          "url": "http://arxiv.org/abs/2609.38164v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.38164v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-29T17:59:28Z",
-          "topics": [
-            "tta"
-          ],
-          "score": 27.90801732638889,
-          "reason": "Matches Test-Time Adaptation."
-        },
-        {
-          "id": "7376796eeb9d43ee",
-          "title": "Multiscale modelling of nanoscaled FETs based on 2D ferroelectric materials",
-          "abstract": "Ferroelectric materials are highly attractive for low-power, high-speed electronics and emerging neuromorphic computing architectures. However, the severe physical scaling limits of conventional bulk (3D) ferroelectrics at the nanoscale have shifted attention towards two-dimensional (2D) ferroelectric monolayers. Accurate device-level performance predictions are essential to accelerate the experimental testing and screening of these novel materials. In this work, we present a multiscale simulation framework that bridges first-principles density functional theory with Non-Equilibrium Green's Function (NEGF) transport calculations. Using a 2D Indium Phosphide monolayer as a case study, our approach leverages a continuously interpolated, polarization-dependent Hamiltonian embedded within a self-consistent Poisson-NEGF solver. The model captures the dynamic interplay between ion movement and electronic transport, naturally reproducing macroscopic hysteresis loops and memory windows without empirical parameters. This predictive pipeline provides a computationally efficient tool to evaluate and optimize next-generation 2D ferroelectric field-effect transistors.",
-          "authors": [
-            "Alejandro Toral-Lopez",
-            "Michele Virgilio",
-            "Gianluca Fiori",
-            "Damiano Marian"
-          ],
-          "url": "http://arxiv.org/abs/2609.37823v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.37823v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-29T15:31:06Z",
-          "topics": [
-            "snn"
-          ],
-          "score": 27.90065786789021,
-          "reason": "Matches SNN / Neuromorphic."
-        },
-        {
-          "id": "06ecc75df92ea23d",
-          "title": "Physical Muon: Orthogonalization as an Equilibrium Computation",
-          "abstract": "Physical neural networks and analog in-memory computing could reduce the energy cost of neural network training. Realizing this potential, however, requires optimizers that combine effective learning with physical implementability. SGD fits local analog updates but struggles on transformers, while Adam family is unstable against analog bias. Muon offers strong training performance, but its Newton--Schulz orthogonalization relies on dense matrix-matrix products. To address this obstacle, we introduce Physical Muon, which computes the orthogonalization as the equilibrium of a continuous-time flow. Random probes approximate the flow using matrix-vector products, reciprocal reads, and local rank-1 writes. To test whether this replacement preserves training performance, we evaluate it on a 10.95M-parameter transformer. The dense flow's mean validation cross-entropy is 0.0085 above Newton--Schulz across nine seeds per method; the probe implementation is 0.0188 above the control across two seeds. Circuit simulations further reproduce the flow dynamics and yield comparable training behavior.",
-          "authors": [
-            "Yuren Hao"
-          ],
-          "url": "http://arxiv.org/abs/2609.37525v1",
-          "pdfUrl": "http://arxiv.org/pdf/2609.37525v1",
-          "source": "arXiv",
-          "publishedAt": "2026-09-29T13:13:55Z",
-          "topics": [
-            "neurosim"
-          ],
-          "score": 27.893853139054233,
-          "reason": "Matches NeuroSim / Hardware-aware DNN."
         }
       ]
     }
